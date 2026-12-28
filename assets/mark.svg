@@ -1,3 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40" fill="#52eadb">
-<path d="M8 4h25l2 7H13l-3 6h18l3 5-7 14H0l3-7h16l3-6H5l-4-5zM31 4h8l6 22L56 4h8L48 36h-8z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 38" fill="none">
+  <style>
+    svg{color:#50ebd6}
+    @media(prefers-color-scheme:light){svg{color:#006960}}
+  </style>
+  <g stroke="currentColor" stroke-width="4.6" stroke-linecap="round">
+    <path d="M23 8C18 2 5 3 5 11C5 21 24 15 24 26C24 35 9 36 4 29"/>
+    <path d="M30 5L40 29M56 5L46 29"/>
+    <circle cx="43" cy="30" r="4.6" stroke-width="3.5"/>
+  </g>
 </svg>

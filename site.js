@@ -166,6 +166,24 @@ views.forEach((button, index) => button.onclick = () => {
   views.forEach(view => view.setAttribute('aria-pressed', String(view === button)));
 });
 
+const copyEmail = byId('copy-email');
+const copyStatus = byId('copy-status');
+let statusTimer;
+copyEmail.hidden = false;
+copyEmail.addEventListener('click', async () => {
+  const address = document.querySelector('.address');
+  clearTimeout(statusTimer);
+  copyStatus.textContent = '';
+  try {
+    await navigator.clipboard.writeText(address.textContent.trim());
+    copyStatus.textContent = 'Email address copied.';
+  } catch {
+    window.getSelection().selectAllChildren(address);
+    copyStatus.textContent = 'Copy unavailable. Please copy the selected address manually.';
+  }
+  statusTimer = setTimeout(() => { copyStatus.textContent = ''; }, 6000);
+});
+
 // Static by default. Only play each accent on its first viewport entry.
 if (motion.matches && 'IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {

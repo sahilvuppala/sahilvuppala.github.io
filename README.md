@@ -4,6 +4,14 @@
 
 ## Changelog
 
+### V1.2
+
+- Replaced the header mark and favicon with an SVG monogram. The V uses two links and a pivot. The 1200 × 630 social preview pairs the same mark with the portfolio arm.
+- Added [Engineering Journey](https://sahilvuppala.github.io/#journey) after the five projects. Each entry links to the relevant Git commit and uses the author's local date (IST). These dates establish when code or documentation was committed. They do not establish when hardware was completed, demonstrated or first made public.
+- Featured the arm wiring schematic and Breachline lobby screenshot. Added the Manipulator Lab motion plots to Build notes. The tracker and line follower retain labelled concept illustrations.
+- Added GitHub to Contact and a copy button with a live status message. If clipboard access fails, the address is selected for manual copying.
+- Certifications remain unpublished pending public MathWorks verification links.
+
 ### V1.1
 
 - Section headings draw a short dimension line and cards ease into view once. The arm settles over 620 ms on a fresh visit without a fragment. Focusing or pressing a control ends the intro immediately. Reduced motion skips these effects and smooth scrolling.
@@ -17,7 +25,7 @@ From the repository root, use any static web server. For example, with Python 3 
 ## Update the site
 
 - Edit the text and links in `index.html`. In `#cards`, each project is one article. Duplicate a standard article for a new project and update its number, category, image, summary, tags, notes and links. Update the count in the section heading. Keep results and credits consistent with the linked repository.
-- Update the hands-on and learning lists independently. Keep technologies used in AI-assisted projects in the separate project description. Add verified certifications as a list under education in `#about`. When a public résumé is available, place it in `assets/` and add an anchor with the `btn` class inside the hero actions.
+- Update the hands-on and learning lists independently. Keep technologies used in AI-assisted projects in the separate project description. Add a Certifications section under education only after verifying the holder and course on each public MathWorks credential page. Link directly to the credential. When a public résumé is available, place it in `assets/` and add an anchor with the `btn` class inside the hero actions.
 - Keep public contact information consistent in the header and contact section. Review the page title, description and 1200 × 630 social image if the introduction changes.
 - `style.css` controls typography, layout and colours. `site.js` handles navigation, the grid/list switch and the arm. With scripts disabled, the initial SVG pose and all project notes remain accessible.
 
@@ -37,5 +45,5 @@ GitHub Pages serves the root of `main` in `sahilvuppala/sahilvuppala.github.io`.
 
 - [Profile and tools](https://github.com/sahilvuppala) and the project repositories linked on the site.
 - [Owen O’Brien](https://github.com/OwenTheGreenBean/Face-Tracking-Turret) designed the original face tracker and wrote its code. [OmArTronics](https://omartronics.com/product/6-dof-robotic-arm-diy-guide/) designed the desktop arm frame. No tracker code or frame files are redistributed here.
-- [Lab screenshot](https://github.com/sahilvuppala/manipulator-lab/blob/main/docs/lab.png) converted to WebP and [arm wiring diagram](https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm/blob/main/docs/wiring_diagram.svg) from Sahil’s project documentation. The other project images and hero are original illustrative SVGs. GitHub and LinkedIn marks identify links to their respective services.
+- [Lab screenshot](https://github.com/sahilvuppala/manipulator-lab/blob/main/docs/lab.png), [motion plots](https://github.com/sahilvuppala/manipulator-lab/blob/main/docs/plots.png) and [arm wiring diagram](https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm/blob/main/docs/wiring_diagram.svg) come from Sahil’s project documentation. The lobby screenshot comes from the [running Breachline demo](https://sahilvuppala.github.io/breachline/). Screenshots are stored as WebP. The tracker, line follower and hero are original illustrative SVGs. GitHub and LinkedIn marks identify links to their respective services.
 - [Space Grotesk](assets/fonts/space-grotesk-LICENSE.txt) and [Inter](assets/fonts/inter-LICENSE.txt) Latin variable fonts from Fontsource under the SIL Open Font License 1.1.

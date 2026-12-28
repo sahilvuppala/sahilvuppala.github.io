@@ -100,6 +100,8 @@ article:focus-within{border-color:#70929e}
 .num{left:16px;top:16px;color:#dce6ed}
 .caption{right:12px;bottom:12px;font-size:10px;color:#bbcbd7}
 .lab .art img{object-position:center 38%}
+.servo .art{background-image:var(--grid);background-size:24px 24px;padding:12px}
+.servo .art img{object-fit:contain}
 .info{padding:clamp(20px,1.8vw,28px)}
 .category{font-size:11px;letter-spacing:.11em}
 .servo .category{color:#ffc480}
@@ -126,6 +128,21 @@ h4{font-size:14px;margin-bottom:5px}
 .links a .icon:last-child{font-size:11px}
 #cards.list article{grid-column:1/-1;display:grid;grid-template-columns:36% 1fr;align-items:start}
 .list .art{height:auto;aspect-ratio:1.5;border:0;border-radius:8px;margin:20px 0 20px 20px}
+.journey{border-top:1px solid var(--line)}
+.journey p,.journey ol{color:var(--muted);font-size:14px;margin:28px 0 0}
+.journey ol{display:grid;grid-template-columns:repeat(5,1fr);padding:0;list-style:none}
+.journey li{position:relative;padding:20px 18px 0 0;border-top:1px solid #39545d}
+.journey li::before{content:"";position:absolute;left:0;top:-6px;width:8px;height:8px;border-radius:50%;border:2px solid var(--accent);background:var(--bg)}
+.journey a{display:block;color:var(--text);font:600 18px/1.4 Space,Arial,sans-serif;margin-bottom:5px}
+.journey a:hover,.journey a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.journey time{display:block;color:var(--accent);font:13px/1.5 var(--mono);margin-bottom:6px}
+@media(max-width:900px){
+  .journey ol{display:block}
+  .journey li{border:0;border-left:1px solid #39545d;padding:0 0 22px 22px}
+  .journey li:last-child{padding-bottom:0}
+  .journey li::before{top:5px;left:-6px}
+  .journey time{margin-bottom:2px}
+}
 .profile{display:grid;grid-template-columns:1fr 1fr;gap:9%;border-top:1px solid var(--line)}
 .profile h2{margin-bottom:28px}
 .profile p{margin-bottom:16px}
@@ -142,6 +159,12 @@ h4{font-size:14px;margin-bottom:5px}
 .contact h2{font-size:clamp(44px,5vw,70px);margin:17px 0}
 .contact .actions{margin:26px 0 18px}
 .address,footer{font-size:14px;color:var(--muted)}
+.email{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+#copy-email{width:44px;height:44px;border-radius:6px;border:1px solid #40505d}
+#copy-status{font-size:14px;color:var(--accent);min-height:1.6em}
+@media(max-width:520px){
+  .contact .actions{display:grid;max-width:310px;margin-inline:auto}
+}
 footer{padding-block:24px}
 @media(min-width:1021px){
   #cards:not(.list) article{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0}

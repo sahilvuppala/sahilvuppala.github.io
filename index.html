@@ -7,25 +7,25 @@
   <meta name="description" content="Robotics and AI student at Manipal University Jaipur. Explore Sahil Vuppala’s work in robot manipulation, computer vision, feedback control and simulation.">
   <meta name="theme-color" content="#090e14">
   <link rel="canonical" href="https://sahilvuppala.github.io/">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/mark.svg?v=1.2" type="image/svg+xml">
   <meta property="og:title" content="Sahil Vuppala | Robotics &amp; AI">
   <meta property="og:description" content="Explore my robotics projects and try a two-joint arm simulation.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sahilvuppala.github.io/">
-  <meta property="og:image" content="https://sahilvuppala.github.io/assets/social.png">
+  <meta property="og:image" content="https://sahilvuppala.github.io/assets/social.png?v=1.2">
   <meta property="og:image:alt" content="Sahil Vuppala, Robotics and AI, beside a two-link robot arm schematic">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=1.1">
-  <script src="site.js?v=1.1" defer></script>
+  <link rel="stylesheet" href="style.css?v=1.2">
+  <script src="site.js?v=1.2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#home" aria-label="Sahil Vuppala home"><img src="assets/mark.svg" width="49" height="32" alt=""></a>
+      <a class="brand" href="#home" aria-label="Sahil Vuppala home"><img src="assets/mark.svg?v=1.2" width="49" height="32" alt=""></a>
       <nav aria-label="Main" id="nav">
         <a href="#home">Home</a>
         <a href="#projects">Projects</a>
@@ -183,7 +183,7 @@
         <article class="tracker">
           <div class="art">
             <img src="assets/tracker.svg" alt="" loading="lazy">
-            <span class="num">01</span><span class="caption">Illustration</span>
+            <span class="num">01</span><span class="caption">Concept illustration</span>
           </div>
           <div class="info">
             <div class="category">Computer vision</div>
@@ -207,8 +207,8 @@
         </article>
         <article class="servo">
           <div class="art">
-            <img src="assets/servo.svg" alt="" loading="lazy">
-            <span class="num">02</span><span class="caption">Illustration</span>
+            <img src="assets/wiring.svg" alt="Six potentiometers connected to an Arduino Nano and a PCA9685 servo driver" loading="lazy">
+            <span class="num">02</span><span class="caption">Wiring diagram</span>
           </div>
           <div class="info">
             <div class="category">Manipulation</div>
@@ -233,7 +233,7 @@
         <article class="line">
           <div class="art">
             <img src="assets/line.svg" alt="" loading="lazy">
-            <span class="num">03</span><span class="caption">Illustration</span>
+            <span class="num">03</span><span class="caption">Concept illustration</span>
           </div>
           <div class="info">
             <div class="category">Feedback control</div>
@@ -257,8 +257,8 @@
         </article>
         <article class="arena">
           <div class="art">
-            <img src="assets/arena.svg" alt="" loading="lazy">
-            <span class="num">04</span><span class="caption">Illustration</span>
+            <img src="assets/breachline.webp" alt="Breachline lobby with bot difficulty and arena selection" loading="lazy">
+            <span class="num">04</span><span class="caption">Screenshot</span>
           </div>
           <div class="info">
             <div class="category">Game development · AI-assisted</div>
@@ -294,6 +294,7 @@
             <div class="notes">
               <details>
                 <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <p><a href="assets/plots.webp">View motion plots and torque breakdown <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
                 <p><a href="assets/lab.webp">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
                 <h4>What I learned</h4>
                 <p>I explored how two elbow configurations can reach the same point and why the Jacobian loses rank when the links line up.</p>
@@ -308,6 +309,17 @@
           </div>
         </article>
       </div>
+    </section>
+    <section class="wrap block journey" id="journey" aria-labelledby="journey-title">
+      <h2 id="journey-title">Engineering Journey</h2>
+      <p>Each date links to a GitHub commit. Project completion dates may differ.</p>
+      <ol>
+        <li><a href="https://github.com/sahilvuppala/pd-line-following-robot/commit/41a58ce0d9ceab182e6113d2428a6e450378336a"><time datetime="2026-11-18">18 Nov 2026</time>Line follower</a>Added the Arduino steering code.</li>
+        <li><a href="https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm/commit/6ff3d5edd9d4140a1a5ae8e7fbe82ce588c38980"><time datetime="2026-11-24">24 Nov 2026</time>6-DOF arm</a>Documented the servo wiring.</li>
+        <li><a href="https://github.com/sahilvuppala/breachline/commit/369e14120d3788fd9411fbe22a9dc73a710ec409"><time datetime="2026-12-23">23 Dec 2026</time>Breachline</a>Added bot matches and online duels.</li>
+        <li><a href="https://github.com/sahilvuppala/manipulator-lab/commit/bec7b3d71885e84163b9e234bf4504be21eb0db4"><time datetime="2026-12-28">28 Dec 2026</time>Manipulator Lab</a>Added the Rust engine and interactive textbook.</li>
+        <li><a href="https://github.com/sahilvuppala/opencv-pan-tilt-face-tracker/commit/29480d2a92096da58aa43fec23fea4a1097d35e2"><time datetime="2026-12-28">28 Dec 2026</time>Face tracker</a>Documented the expo adaptation.</li>
+      </ol>
     </section>
     <div class="wrap profile block">
       <section id="about" aria-labelledby="about-title">
@@ -333,9 +345,14 @@
         <p>Have a question about a build or an idea for a robotics project?</p>
         <div class="actions">
           <a class="btn primary" href="mailto:sahil8790999936@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg> Email Me</a>
+          <a class="btn" href="https://github.com/sahilvuppala"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
           <a class="btn" href="https://www.linkedin.com/in/sahil-vuppala-06b82632b/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg> LinkedIn <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
         </div>
-        <a class="address" href="mailto:sahil8790999936@gmail.com">sahil8790999936@gmail.com</a>
+        <div class="email">
+          <a class="address" href="mailto:sahil8790999936@gmail.com">sahil8790999936@gmail.com</a>
+          <button id="copy-email" type="button" hidden aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button>
+        </div>
+        <div id="copy-status" role="status"></div>
       </div>
     </section>
   </main>
