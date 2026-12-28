@@ -7,7 +7,7 @@
 ### V1.2
 
 - Replaced the header mark and favicon with an SVG monogram. The V uses two links and a pivot. The 1200 × 630 social preview pairs the same mark with the portfolio arm.
-- Added [Engineering Journey](https://sahilvuppala.github.io/#journey) after the five projects. Each entry links to the relevant Git commit and uses the author's local date (IST). These dates establish when code or documentation was committed. They do not establish when hardware was completed, demonstrated or first made public.
+- Added [Engineering Journey](https://sahilvuppala.github.io/#journey) after the five projects. Each entry shows the year of development and links to the project repository.
 - Featured the arm wiring schematic and Breachline lobby screenshot. Added the Manipulator Lab motion plots to Build notes. The tracker and line follower retain labelled concept illustrations.
 - Added GitHub to Contact and a copy button with a live status message. If clipboard access fails, the address is selected for manual copying.
 - Certifications remain unpublished pending public MathWorks verification links.
