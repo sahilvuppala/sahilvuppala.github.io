@@ -57,13 +57,58 @@ function renderArm() {
     const percent = (v - input.min) / (input.max - input.min) * 100;
     input.style.setProperty('--progress', percent + '%');
     input.setAttribute('aria-valuetext', v + ' degrees');
-    byId('a' + (i + 1)).textContent = String(v).replace('-', '−') + '°';
+    byId('a' + (i + 1)).textContent = String(Math.round(v)).replace('-', '−') + '°';
   });
 }
 
+const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+let frame;
+function resetPose() {
+  cancelAnimationFrame(frame);
+  frame = null;
+  joints.forEach(input => {
+    input.removeAttribute('step');
+    input.value = input.defaultValue;
+  });
+  renderArm();
+  byId('xy').removeAttribute('aria-busy');
+}
+function finishIntro() {
+  if (frame) resetPose();
+}
+
+// Drive the native controls so the geometry and readout share one FK calculation.
+function settle(start) {
+  const remaining = 1 - (performance.now() - start) / 620;
+  if (remaining <= 0 || !motion.matches) return finishIntro();
+  const offset = remaining * remaining * (3 - 2 * remaining);
+  joints[0].value = Number(joints[0].defaultValue) + 9 * offset;
+  joints[1].value = Number(joints[1].defaultValue) - 20 * offset;
+  renderArm();
+  frame = requestAnimationFrame(() => settle(start));
+}
+
 renderArm();
-controls.addEventListener('input', renderArm);
-controls.addEventListener('reset', () => requestAnimationFrame(renderArm));
+if (motion.matches && !location.hash && joints.every(input => input.value === input.defaultValue)) {
+  byId('xy').setAttribute('aria-busy', 'true');
+  joints.forEach(input => input.step = '0.01');
+  settle(performance.now());
+}
+controls.addEventListener('focusin', finishIntro);
+controls.addEventListener('pointerdown', finishIntro);
+controls.addEventListener('input', event => {
+  // An assistive device can send input without first moving focus.
+  if (frame) {
+    const value = event.target.value;
+    resetPose();
+    event.target.value = value;
+  }
+  renderArm();
+});
+controls.addEventListener('reset', event => {
+  event.preventDefault();
+  resetPose();
+});
 controls.hidden = false;
 byId('demo-mode').textContent = 'Interactive demo';
 
@@ -111,6 +156,7 @@ function currentSection() {
 for (const event of ['scroll','resize','hashchange','load']) {
   window.addEventListener(event, currentSection, {passive:true});
 }
+currentSection();
 
 const layout = document.querySelector('.switch');
 layout.hidden = false;
@@ -119,3 +165,15 @@ views.forEach((button, index) => button.onclick = () => {
   byId('cards').classList.toggle('list', index === 1);
   views.forEach(view => view.setAttribute('aria-pressed', String(view === button)));
 });
+
+// Static by default. Only play each accent on its first viewport entry.
+if (motion.matches && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      observer.unobserve(entry.target);
+      if (motion.matches) entry.target.classList.add('entered');
+    }
+  });
+  document.querySelectorAll('.kicker, h2, article').forEach(el => observer.observe(el));
+}

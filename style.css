@@ -91,7 +91,8 @@ h2{font-size:clamp(32px,3vw,46px)}
 .switch [aria-pressed=true]{background:#153337;color:var(--accent)}
 #cards{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;align-items:start}
 article{grid-column:span 2;border:1px solid #283540;border-radius:13px;background:#0e151d;overflow:hidden;transition:border-color .2s;min-width:0}
-article:hover{border-color:#4a6473}
+article:focus-within{border-color:#70929e}
+@media(hover:hover){article:hover{border-color:#507681}}
 .lab,.arena{grid-column:span 3}
 .art{position:relative;height:clamp(200px,16.8vw,251px);background-color:#0b1922;overflow:hidden;border-bottom:1px solid var(--line)}
 .art img{width:100%;height:100%;display:block;object-fit:cover}
@@ -128,11 +129,12 @@ h4{font-size:14px;margin-bottom:5px}
 .profile{display:grid;grid-template-columns:1fr 1fr;gap:9%;border-top:1px solid var(--line)}
 .profile h2{margin-bottom:28px}
 .profile p{margin-bottom:16px}
-.profile h3,.education{gap:12px;font:550 17px Inter,Arial,sans-serif}
+.profile h3,.education{gap:12px;letter-spacing:-.015em;font:550 17px/1.4 Inter,Arial,sans-serif}
 .education{margin-top:28px;line-height:1.5}
 .education small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
 .profile .icon{color:var(--accent);width:24px;height:24px}
-.profile .tags{margin:15px 0 28px;gap:10px}
+.profile .tags{margin:14px 0 24px;gap:10px}
+.profile .stack{font-size:15px;margin:0;max-width:48ch}
 .profile .tags li{font-size:14px;padding:7px 12px}
 .contact{text-align:center;border-top:1px solid var(--line);padding:75px 0;background-position:center}
 .contact .kicker,.contact .actions{justify-content:center}
@@ -163,12 +165,18 @@ footer{padding-block:24px}
   #cards{grid-template-columns:repeat(2,1fr)}
   article,.lab,.arena{grid-column:span 1}
   .art{height:auto;aspect-ratio:1.7}
-  #cards:not(.list) .arena{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
-  .arena .art{height:100%;aspect-ratio:auto}
+  #cards:not(.list) article:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+  #cards:not(.list) article:last-child .art{height:100%;aspect-ratio:auto;position:relative}
+  #cards:not(.list) article:last-child .art img{position:absolute;inset:0}
   .demo-name,.category{font-size:10px}
   output{font-size:12px;gap:7px}
   output span+span{padding-left:7px}
   .profile{gap:5%}
+}
+@media(min-width:721px) and (max-width:1020px){
+  #cards:not(.list) article:not(:last-child){align-self:stretch;display:flex;flex-direction:column}
+  #cards:not(.list) article:not(:last-child) .info{display:flex;flex-direction:column;flex:1}
+  #cards:not(.list) .notes{margin-top:auto}
 }
 @media(max-width:860px){
   .bar{height:67px}
@@ -191,11 +199,11 @@ footer{padding-block:24px}
   .brand img{width:43px}
   #menu{display:grid;width:34px;height:42px}
   .social{gap:14px}
-  nav{display:none;position:absolute;top:100%;width:100%;padding:10px 20px;background:#0d161e;border:1px solid var(--line);border-radius:8px}
+  nav{display:none;max-height:calc(100dvh - 68px);overflow:auto;position:absolute;top:100%;width:100%;padding:10px 20px;background:#0d161e;border:1px solid var(--line);border-radius:8px}
   nav.open,header:has(#menu[hidden]) nav{display:flex;flex-direction:column;align-items:stretch;gap:1px}
   header:has(#menu[hidden]){position:static}
   header:has(#menu[hidden]) .bar{flex-wrap:wrap;height:auto}
-  header:has(#menu[hidden]) nav{position:static;transform:none;flex-direction:row;justify-content:space-between;order:3;padding:0}
+  header:has(#menu[hidden]) nav{flex-wrap:wrap;max-height:none;position:static;transform:none;flex-direction:row;justify-content:space-between;order:3;padding:0}
   .hero-inner{padding:47px 0 34px;gap:19px}
   .kicker{font-size:11px}
   h1{font-size:12.1vw;margin:15px 0}
@@ -219,10 +227,18 @@ footer{padding-block:24px}
   .block{padding-block:40px}
   h2{font-size:clamp(24px,6.6vw,32px)}
   .count{font-size:11px;margin-left:6px}
-  .switch button{width:34px;height:32px}
-  #cards,#cards:not(.list) .arena,#cards.list article{display:block}
+  .switch button{width:36px;height:36px}
+  .list .category::before{content:counter(list-item,decimal-leading-zero) " / ";color:var(--muted)}
+  .list article{counter-increment:list-item}
+  .links a,#controls button{min-height:40px}
+  #controls button{width:40px}
+  #controls{column-gap:4%}
+  input[type=range]{height:36px}
+  input::-webkit-slider-thumb{width:18px;height:18px}
+  input::-moz-range-thumb{width:18px;height:18px}
+  #cards,#cards:not(.list) article:last-child,#cards.list article{display:block}
   article+article{margin-top:20px}
-  .art,.arena .art{aspect-ratio:1.7;height:auto}
+  .art,#cards:not(.list) article:last-child .art{aspect-ratio:1.7;height:auto}
   .list .art{display:none}
   .list article+article{margin-top:12px}
   .profile p,.contact p{font-size:15px}
@@ -234,8 +250,30 @@ footer{padding-block:24px}
   .wrap{width:92%}
   .btn{padding-inline:11px}
   .demo-name .icon,label em,.count{display:none}
-  .switch button{width:30px}
+  .switch button{width:32px}
+  .section-head{gap:10px}
+  .switch{flex:none}
   .description{font-size:14px}
 }
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+nav a:focus-visible,summary:focus-visible{outline-offset:-2px;border-radius:4px}
+.switch button:focus-visible{position:relative;z-index:1}
+h2{position:relative}
+h2::after{
+  content:"";position:absolute;left:0;top:calc(100% + 9px);width:80px;height:7px;
+  border-inline:1px solid currentColor;color:#50ebd696;
+  background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat,
+    repeating-linear-gradient(90deg,transparent 0 9px,currentColor 9px 10px) center/100% 3px no-repeat
+}
+.contact h2::after{left:50%;transform:translateX(-50%)}
+.contact h2{margin-bottom:31px}
+@keyframes draft{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes arrive{from{opacity:.76;transform:translateY(9px)}}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  h2.entered::after,.kicker.entered::before,.kicker.entered::after{animation:draft .55s ease-out}
+  article.entered{animation:arrive .38s ease-out}
+  article{transition:border-color .2s,translate .2s}
+  @media(hover:hover){article:hover{translate:0 -3px}}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

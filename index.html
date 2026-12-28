@@ -18,8 +18,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=1.1">
+  <script src="site.js?v=1.1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +27,7 @@
     <div class="wrap bar">
       <a class="brand" href="#home" aria-label="Sahil Vuppala home"><img src="assets/mark.svg" width="49" height="32" alt=""></a>
       <nav aria-label="Main" id="nav">
-        <a href="#home" aria-current="location">Home</a>
+        <a href="#home">Home</a>
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -188,7 +188,7 @@
           <div class="info">
             <div class="category">Computer vision</div>
             <h3>OpenCV Pan-Tilt Face Tracker</h3>
-            <p>I adapted Owen O’Brien’s OpenCV tracker and demonstrated horizontal pan only at the expo. I later fixed the tilt restriction by having the parts reprinted.</p>
+            <p>This educational adaptation of Owen O’Brien’s tracker demonstrated horizontal tracking at the expo. Print tolerances restricted tilt.</p>
             <ul class="tags"><li>OpenCV</li><li>Python</li><li>Arduino</li></ul>
             <div class="notes">
               <details>
@@ -255,39 +255,13 @@
             </div>
           </div>
         </article>
-        <article class="lab">
-          <div class="art">
-            <img src="assets/lab.webp" alt="Manipulator Lab showing joint controls and a 3D model in the forward kinematics view" loading="lazy">
-            <span class="num">04</span><span class="caption">Screenshot</span>
-          </div>
-          <div class="info">
-            <div class="category">Simulation</div>
-            <h3>Manipulator Lab</h3>
-            <p>An interactive robotics textbook with a 3D, two-degree-of-freedom arm simulator. Move a joint and compare the pose with the equations.</p>
-            <ul class="tags"><li>Rust</li><li>WebAssembly</li><li>Kinematics</li></ul>
-            <div class="notes">
-              <details>
-                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-                <p><a href="assets/lab.webp">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
-                <h4>What I learned</h4>
-                <p>I explored how two elbow configurations can reach the same point and why the Jacobian loses rank when the links line up.</p>
-                <h4>Results &amp; limitations</h4>
-                <p>The lab runs in the browser and includes 32 lessons. The arm is rendered in 3D, but both links move in one vertical plane.</p>
-              </details>
-              <div class="links">
-                <a href="https://github.com/sahilvuppala/manipulator-lab" aria-label="Manipulator Lab on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
-                <a href="https://sahilvuppala.github.io/manipulator-lab/" aria-label="Manipulator Lab live demo">Live demo <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
-              </div>
-            </div>
-          </div>
-        </article>
         <article class="arena">
           <div class="art">
             <img src="assets/arena.svg" alt="" loading="lazy">
-            <span class="num">05</span><span class="caption">Illustration</span>
+            <span class="num">04</span><span class="caption">Illustration</span>
           </div>
           <div class="info">
-            <div class="category">Game development</div>
+            <div class="category">Game development · AI-assisted</div>
             <h3>Breachline</h3>
             <p>A browser-based arena game with solo bot practice and online matches. Players can switch maps, adjust controls and customise the HUD.</p>
             <ul class="tags"><li>JavaScript</li><li>Three.js</li><li>PeerJS</li><li>WebRTC</li></ul>
@@ -307,6 +281,32 @@
             </div>
           </div>
         </article>
+        <article class="lab">
+          <div class="art">
+            <img src="assets/lab.webp" alt="Manipulator Lab showing joint controls and a 3D model in the forward kinematics view" loading="lazy">
+            <span class="num">05</span><span class="caption">Screenshot</span>
+          </div>
+          <div class="info">
+            <div class="category">Simulation · AI-assisted</div>
+            <h3>Manipulator Lab</h3>
+            <p>An interactive robotics textbook with a 3D, two-degree-of-freedom arm simulator. Move a joint and compare the pose with the equations.</p>
+            <ul class="tags"><li>Rust</li><li>WebAssembly</li><li>Kinematics</li></ul>
+            <div class="notes">
+              <details>
+                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <p><a href="assets/lab.webp">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
+                <h4>What I learned</h4>
+                <p>I explored how two elbow configurations can reach the same point and why the Jacobian loses rank when the links line up.</p>
+                <h4>Results &amp; limitations</h4>
+                <p>The lab runs in the browser and includes 32 lessons. The arm is rendered in 3D, but both links move in one vertical plane.</p>
+              </details>
+              <div class="links">
+                <a href="https://github.com/sahilvuppala/manipulator-lab" aria-label="Manipulator Lab on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a href="https://sahilvuppala.github.io/manipulator-lab/" aria-label="Manipulator Lab live demo">Live demo <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
     <div class="wrap profile block">
@@ -318,10 +318,12 @@
       </section>
       <section id="skills" aria-labelledby="skills-title">
         <h2 id="skills-title">Technical Skills</h2>
-        <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chip"/></svg> Used in projects</h3>
-        <ul class="tags"><li>Python</li><li>Arduino</li><li>Git</li><li>GitHub</li><li>OpenCV</li><li>Rust / WebAssembly</li><li>JavaScript</li></ul>
+        <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chip"/></svg> Hands-on tools</h3>
+        <ul class="tags"><li>Python</li><li>Arduino</li><li>Git</li><li>GitHub</li><li>OpenCV</li></ul>
         <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book"/></svg> Currently learning</h3>
         <ul class="tags"><li>C++</li><li>MATLAB</li><li>Simulink</li><li>Linux</li><li>ROS 2</li><li>Gazebo</li><li>Fusion 360</li></ul>
+        <h3>Technology in AI-assisted projects</h3>
+        <p class="stack">Breachline uses JavaScript and Three.js. Manipulator Lab runs Rust compiled to WebAssembly.</p>
       </section>
     </div>
     <section id="contact" class="contact" aria-labelledby="contact-title">
