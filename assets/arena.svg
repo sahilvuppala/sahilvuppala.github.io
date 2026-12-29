@@ -1,76 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none" stroke="#ff786a" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8">
-<defs>
- <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0H34" opacity=".18" stroke-width="1"/></pattern>
- <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v8" opacity=".65" stroke-width="3"/></pattern>
- <radialGradient id="bg"><stop stop-color="#ff786a" stop-opacity=".19"/><stop offset="1" stop-color="#ff786a" stop-opacity="0"/></radialGradient>
- <linearGradient id="m" x2=".3" y2="1"><stop stop-color="#ff786a" stop-opacity=".52"/><stop offset=".5" stop-color="#25151e"/><stop offset="1" stop-color="#ff786a" stop-opacity=".28"/></linearGradient>
- <linearGradient id="s"><stop stop-color="#25151e"/><stop offset=".45" stop-color="#ff786a" stop-opacity=".4"/><stop offset="1" stop-color="#25151e"/></linearGradient>
- <radialGradient id="lens" cx=".64" cy=".32"><stop stop-color="#ffc4ad"/><stop offset=".24" stop-color="#ff786a" stop-opacity=".4"/><stop offset=".62" stop-color="#25151e"/><stop offset="1" stop-color="#ff786a" stop-opacity=".35"/></radialGradient>
- <g id="screw"><circle r="5" fill="#25151e"/><path d="M-2 2l4-4"/></g>
-</defs>
-<g stroke="none"><rect width="600" height="360" fill="#25151e"/><rect width="600" height="360" fill="url(#bg)"/><rect width="600" height="360" fill="url(#grid)"/></g>
-<path d="M25 180h550M300 16v328" stroke-dasharray="8 8" opacity=".42"/>
-<path d="M85 92h16m-8-8v16m410 154h16m-8-8v16M90 270h16m-8-8v16M490 90h16m-8-8v16" opacity=".55"/>
-<g fill="#25151e"><path d="M15 183 302 55 587 183 300 311Z" fill="url(#m)"/>
-<g transform="translate(48 181)">
-<path d="M0 0l38 16.72 245 -107.8v-48l-38 -16.72 -245 107.8Z"/>
-<path d="M0 0l38 16.72v-48L0 -48Z" fill="url(#m)"/>
-<path d="M0 -48l38 16.72 245 -107.8"/>
-<path d="M38 16.72l245 -107.8v-48l-245 107.8Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(245 113)">
-<path d="M0 0l36 15.84 77 -33.88v-65l-36 -15.84 -77 33.88Z"/>
-<path d="M0 0l36 15.84v-65L0 -65Z" fill="url(#m)"/>
-<path d="M0 -65l36 15.84 77 -33.88"/>
-<path d="M36 15.84l77 -33.88v-65l-77 33.88Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(294 73)">
-<path d="M0 0l239 105.16 20 -8.8v-34l-239 -105.16 -20 8.8Z"/>
-<path d="M0 0l239 105.16v-34L0 -34Z" fill="url(#m)"/>
-<path d="M0 -34l239 105.16 20 -8.8"/>
-<path d="M239 105.16l20 -8.8v-34l-20 8.8Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(127 165)">
-<path d="M0 0l84 36.96 32 -14.08v-38l-84 -36.96 -32 14.08Z"/>
-<path d="M0 0l84 36.96v-38L0 -38Z" fill="url(#m)"/>
-<path d="M0 -38l84 36.96 32 -14.08"/>
-<path d="M84 36.96l32 -14.08v-38l-32 14.08Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(316 152)">
-<path d="M0 0l50 22 96 -42.24v-42l-50 -22 -96 42.24Z"/>
-<path d="M0 0l50 22v-42L0 -42Z" fill="url(#m)"/>
-<path d="M0 -42l50 22 96 -42.24"/>
-<path d="M50 22l96 -42.24v-42l-96 42.24Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(431 148)">
-<path d="M0 0l37 16.28 35 -15.4v-60l-37 -16.28 -35 15.4Z"/>
-<path d="M0 0l37 16.28v-60L0 -60Z" fill="url(#m)"/>
-<path d="M0 -60l37 16.28 35 -15.4"/>
-<path d="M37 16.28l35 -15.4v-60l-35 15.4Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(213 195)">
-<path d="M0 0l49 21.56 101 -44.44v-30l-49 -21.56 -101 44.44Z"/>
-<path d="M0 0l49 21.56v-30L0 -30Z" fill="url(#m)"/>
-<path d="M0 -30l49 21.56 101 -44.44"/>
-<path d="M49 21.56l101 -44.44v-30l-101 44.44Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(328 211)">
-<path d="M0 0l60 26.4 41 -18.04v-37l-60 -26.4 -41 18.04Z"/>
-<path d="M0 0l60 26.4v-37L0 -37Z" fill="url(#m)"/>
-<path d="M0 -37l60 26.4 41 -18.04"/>
-<path d="M60 26.4l41 -18.04v-37l-41 18.04Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(136 220)">
-<path d="M0 0l39 17.16 32 -14.08v-29l-39 -17.16 -32 14.08Z"/>
-<path d="M0 0l39 17.16v-29L0 -29Z" fill="url(#m)"/>
-<path d="M0 -29l39 17.16 32 -14.08"/>
-<path d="M39 17.16l32 -14.08v-29l-32 14.08Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(410 234)">
-<path d="M0 0l116 51.04 38 -16.72v-56l-116 -51.04 -38 16.72Z"/>
-<path d="M0 0l116 51.04v-56L0 -56Z" fill="url(#m)"/>
-<path d="M0 -56l116 51.04 38 -16.72"/>
-<path d="M116 51.04l38 -16.72v-56l-38 16.72Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(306 287)">
-<path d="M0 0l132 58.08 21 -9.24v-28l-132 -58.08 -21 9.24Z"/>
-<path d="M0 0l132 58.08v-28L0 -28Z" fill="url(#m)"/>
-<path d="M0 -28l132 58.08 21 -9.24"/>
-<path d="M132 58.08l21 -9.24v-28l-21 9.24Z" fill="url(#stripe)" opacity=".66"/>
-</g><g transform="translate(241 259)">
-<path d="M0 0l52 22.88 45 -19.8v-64l-52 -22.88 -45 19.8Z"/>
-<path d="M0 0l52 22.88v-64L0 -64Z" fill="url(#m)"/>
-<path d="M0 -64l52 22.88 45 -19.8"/>
-<path d="M52 22.88l45 -19.8v-64l-45 19.8Z" fill="url(#stripe)" opacity=".66"/>
-</g>
-<g stroke="#ffc4ad" stroke-width="3" fill="none"><circle cx="300" cy="180" r="29"/><path d="M254 180h35m22 0h35M300 134v35m0 22v35"/><circle cx="300" cy="180" r="2"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="360" viewBox="0 0 600 360" fill="none" stroke="#51d9f5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8">
+  <defs>
+    <radialGradient id="bg">
+      <stop stop-color="#51d9f5" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#51d9f5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="m" x2=".3" y2="1">
+      <stop stop-color="#51d9f5" stop-opacity=".52"/>
+      <stop offset=".5" stop-color="#0b1b26"/>
+      <stop offset="1" stop-color="#51d9f5" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="s">
+      <stop stop-color="#0b1b26"/>
+      <stop offset=".45" stop-color="#51d9f5" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#0b1b26"/>
+    </linearGradient>
+    <radialGradient id="lens" cx=".64" cy=".32">
+      <stop stop-color="#b4f5ff"/>
+      <stop offset=".24" stop-color="#51d9f5" stop-opacity=".4"/>
+      <stop offset=".62" stop-color="#0b1b26"/>
+      <stop offset="1" stop-color="#51d9f5" stop-opacity=".35"/>
+    </radialGradient>
+    <g id="screw">
+      <circle r="5" fill="#0b1b26"/>
+      <path d="M-2 2l4-4"/>
+    </g>
+  </defs>
+  <g stroke="none">
+    <rect width="600" height="360" fill="#0b1b26"/>
+    <rect width="600" height="360" fill="url(#bg)"/>
+  </g>
+  <path d="M25 180h550M300 16v328" stroke-dasharray="8 8" opacity=".42"/>
+  <path d="M85 92h16m-8-8v16m410 154h16m-8-8v16M90 270h16m-8-8v16M490 90h16m-8-8v16" opacity=".55"/>
+  <g fill="#0b1b26">
+    <path d="M15 183 302 55 587 183 300 311Z" fill="url(#m)"/>
+    <g transform="translate(48 181)">
+      <path d="M0 0l38 16.72 245 -107.8v-48l-38 -16.72 -245 107.8Z"/>
+      <path d="M0 0l38 16.72v-48L0 -48Z" fill="url(#m)"/>
+      <path d="M0 -48l38 16.72 245 -107.8"/>
+      <path d="M38 16.72l245 -107.8v-48l-245 107.8Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(245 113)">
+      <path d="M0 0l36 15.84 77 -33.88v-65l-36 -15.84 -77 33.88Z"/>
+      <path d="M0 0l36 15.84v-65L0 -65Z" fill="url(#m)"/>
+      <path d="M0 -65l36 15.84 77 -33.88"/>
+      <path d="M36 15.84l77 -33.88v-65l-77 33.88Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(294 73)">
+      <path d="M0 0l239 105.16 20 -8.8v-34l-239 -105.16 -20 8.8Z"/>
+      <path d="M0 0l239 105.16v-34L0 -34Z" fill="url(#m)"/>
+      <path d="M0 -34l239 105.16 20 -8.8"/>
+      <path d="M239 105.16l20 -8.8v-34l-20 8.8Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(127 165)">
+      <path d="M0 0l84 36.96 32 -14.08v-38l-84 -36.96 -32 14.08Z"/>
+      <path d="M0 0l84 36.96v-38L0 -38Z" fill="url(#m)"/>
+      <path d="M0 -38l84 36.96 32 -14.08"/>
+      <path d="M84 36.96l32 -14.08v-38l-32 14.08Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(316 152)">
+      <path d="M0 0l50 22 96 -42.24v-42l-50 -22 -96 42.24Z"/>
+      <path d="M0 0l50 22v-42L0 -42Z" fill="url(#m)"/>
+      <path d="M0 -42l50 22 96 -42.24"/>
+      <path d="M50 22l96 -42.24v-42l-96 42.24Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(431 148)">
+      <path d="M0 0l37 16.28 35 -15.4v-60l-37 -16.28 -35 15.4Z"/>
+      <path d="M0 0l37 16.28v-60L0 -60Z" fill="url(#m)"/>
+      <path d="M0 -60l37 16.28 35 -15.4"/>
+      <path d="M37 16.28l35 -15.4v-60l-35 15.4Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(213 195)">
+      <path d="M0 0l49 21.56 101 -44.44v-30l-49 -21.56 -101 44.44Z"/>
+      <path d="M0 0l49 21.56v-30L0 -30Z" fill="url(#m)"/>
+      <path d="M0 -30l49 21.56 101 -44.44"/>
+      <path d="M49 21.56l101 -44.44v-30l-101 44.44Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(328 211)">
+      <path d="M0 0l60 26.4 41 -18.04v-37l-60 -26.4 -41 18.04Z"/>
+      <path d="M0 0l60 26.4v-37L0 -37Z" fill="url(#m)"/>
+      <path d="M0 -37l60 26.4 41 -18.04"/>
+      <path d="M60 26.4l41 -18.04v-37l-41 18.04Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(136 220)">
+      <path d="M0 0l39 17.16 32 -14.08v-29l-39 -17.16 -32 14.08Z"/>
+      <path d="M0 0l39 17.16v-29L0 -29Z" fill="url(#m)"/>
+      <path d="M0 -29l39 17.16 32 -14.08"/>
+      <path d="M39 17.16l32 -14.08v-29l-32 14.08Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(410 234)">
+      <path d="M0 0l116 51.04 38 -16.72v-56l-116 -51.04 -38 16.72Z"/>
+      <path d="M0 0l116 51.04v-56L0 -56Z" fill="url(#m)"/>
+      <path d="M0 -56l116 51.04 38 -16.72"/>
+      <path d="M116 51.04l38 -16.72v-56l-38 16.72Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(306 287)">
+      <path d="M0 0l132 58.08 21 -9.24v-28l-132 -58.08 -21 9.24Z"/>
+      <path d="M0 0l132 58.08v-28L0 -28Z" fill="url(#m)"/>
+      <path d="M0 -28l132 58.08 21 -9.24"/>
+      <path d="M132 58.08l21 -9.24v-28l-21 9.24Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g transform="translate(241 259)">
+      <path d="M0 0l52 22.88 45 -19.8v-64l-52 -22.88 -45 19.8Z"/>
+      <path d="M0 0l52 22.88v-64L0 -64Z" fill="url(#m)"/>
+      <path d="M0 -64l52 22.88 45 -19.8"/>
+      <path d="M52 22.88l45 -19.8v-64l-45 19.8Z" fill="url(#m)" opacity=".66"/>
+    </g>
+    <g stroke="#b4f5ff" stroke-width="3" fill="none">
+      <circle cx="300" cy="180" r="29"/>
+      <path d="M254 180h35m22 0h35M300 134v35m0 22v35"/>
+      <circle cx="300" cy="180" r="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,62 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none" stroke="#f29f58" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8">
-<defs>
- <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0H34" opacity=".18" stroke-width="1"/></pattern>
- <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v8" opacity=".65" stroke-width="3"/></pattern>
- <radialGradient id="bg"><stop stop-color="#f29f58" stop-opacity=".19"/><stop offset="1" stop-color="#f29f58" stop-opacity="0"/></radialGradient>
- <linearGradient id="m" x2=".3" y2="1"><stop stop-color="#f29f58" stop-opacity=".52"/><stop offset=".5" stop-color="#221810"/><stop offset="1" stop-color="#f29f58" stop-opacity=".28"/></linearGradient>
- <linearGradient id="s"><stop stop-color="#221810"/><stop offset=".45" stop-color="#f29f58" stop-opacity=".4"/><stop offset="1" stop-color="#221810"/></linearGradient>
- <radialGradient id="lens" cx=".64" cy=".32"><stop stop-color="#ffdfa6"/><stop offset=".24" stop-color="#f29f58" stop-opacity=".4"/><stop offset=".62" stop-color="#221810"/><stop offset="1" stop-color="#f29f58" stop-opacity=".35"/></radialGradient>
- <g id="screw"><circle r="5" fill="#221810"/><path d="M-2 2l4-4"/></g>
-</defs>
-<g stroke="none"><rect width="600" height="360" fill="#221810"/><rect width="600" height="360" fill="url(#bg)"/><rect width="600" height="360" fill="url(#grid)"/></g>
-<path d="M25 180h550M300 16v328" stroke-dasharray="8 8" opacity=".42"/>
-<path d="M85 92h16m-8-8v16m410 154h16m-8-8v16M90 270h16m-8-8v16M490 90h16m-8-8v16" opacity=".55"/>
-<g fill="#221810">
-<defs>
- <g id="servo">
-  <rect x="-32" y="-25" width="61" height="57" rx="7" fill="url(#m)"/>
-  <path d="M-32-18h-9v10h9m61-10h9v10h-9"/>
-  <circle r="25"/><circle r="21" fill="url(#m)"/><circle r="12" stroke="#ffdfa6"/>
-  <circle r="7" fill="url(#s)"/>
-  <use href="#screw" x="-25" y="24"/><use href="#screw" x="22" y="24"/>
- </g>
- <g id="bracket">
-  <rect x="-15" y="-27" width="185" height="52" rx="10"/>
-  <rect x="-15" y="-27" width="185" height="52" rx="10" fill="url(#m)"/>
-  <path d="M20-19H126L118-10H40ZM20 18H125L115 8H41ZM68-4H115V4H68Z"/>
-  <path d="M31-1H57" stroke="#ffdfa6" stroke-width="3"/>
- </g>
-</defs>
-<g fill="none" opacity=".7">
-<ellipse cx="267" cy="286" rx="165" ry="39" stroke-dasharray="6 6"/>
-<path d="M92 290V59H469V271M194 42v235m170-238v181M105 255A154 154 0 0 1 342 92" stroke-dasharray="4 6"/>
-<path d="M83 65l9-9 9 9m-18 215 9 9 9-9M431 59h40"/>
-</g>
-<g transform="translate(259 278)">
- <path d="M-114-1V9c0 40 228 40 228 0V-1Z" fill="url(#s)"/>
- <ellipse rx="114" ry="28"/>
- <path d="M-75-39V-6c0 26 150 26 150 0v-33" fill="url(#s)"/>
- <ellipse cy="-39" rx="75" ry="18"/>
- <path d="M-60-37v-8h120v9c0 27-120 27-120 0" fill="url(#m)"/>
- <ellipse cy="-45" rx="60" ry="15"/>
- <path d="M-48-49L-29-97H27L48-49Z" fill="url(#m)"/>
- <use href="#screw" x="-96"/><use href="#screw" x="96"/><use href="#screw" y="20"/>
-</g>
-<g stroke-width="2">
-<path d="M270 206C164 233 107 124 185 92Q301 11 360 100L440 164M242 193C168 236 128 98 182 90Q274 30 361 94" fill="none"/>
-<g transform="translate(277 190) rotate(-124) scale(.8 .85)"><use href="#bracket"/></g>
-<g transform="translate(245 207) rotate(-122) scale(.88 .82)"><use href="#bracket"/></g>
-<g transform="translate(250 204) rotate(-17)"><use href="#servo"/></g>
-<path d="M175 73L355 55 372 85 350 106 190 127Z"/>
-<g transform="translate(188 96) rotate(-6) scale(1.07 .86)"><use href="#bracket"/></g>
-<g transform="translate(181 95) rotate(16)"><use href="#servo"/></g>
-<g transform="translate(348 78) rotate(46) scale(.66 .71)"><use href="#bracket"/></g>
-<g transform="translate(349 78) rotate(-6) scale(.87)"><use href="#servo"/></g>
-<g transform="translate(418 156) rotate(38) scale(.66)"><use href="#servo"/></g>
-<g transform="translate(427 173) rotate(25)">
- <path d="M-24 0H24V50H-24Z" fill="url(#s)"/><path d="M-30 8H30V20H-30ZM-28 33H28V43H-28Z" fill="url(#m)"/>
- <path d="M-9 43L-35 64V100L-25 108V73L0 56 25 73V108L35 100V64L9 43" fill="url(#m)"/>
- <path d="M-22 81V106M22 81V106" stroke="#ffdfa6" stroke-width="4"/>
- <use href="#screw" x="-16" y="56"/><use href="#screw" x="16" y="56"/>
-</g></g>
-<path d="M132 133A62 62 0 0 1 202 37l-12 4M384 44a53 53 0 0 1 11 58l-3-12" stroke="#ffdfa6" fill="none"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="360" viewBox="0 0 600 360" fill="none" stroke="#51d9f5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8">
+  <defs>
+    <radialGradient id="bg">
+      <stop stop-color="#51d9f5" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#51d9f5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="m" x2=".3" y2="1">
+      <stop stop-color="#51d9f5" stop-opacity=".52"/>
+      <stop offset=".5" stop-color="#0b1b26"/>
+      <stop offset="1" stop-color="#51d9f5" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="s">
+      <stop stop-color="#0b1b26"/>
+      <stop offset=".45" stop-color="#51d9f5" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#0b1b26"/>
+    </linearGradient>
+    <radialGradient id="lens" cx=".64" cy=".32">
+      <stop stop-color="#b4f5ff"/>
+      <stop offset=".24" stop-color="#51d9f5" stop-opacity=".4"/>
+      <stop offset=".62" stop-color="#0b1b26"/>
+      <stop offset="1" stop-color="#51d9f5" stop-opacity=".35"/>
+    </radialGradient>
+    <g id="screw">
+      <circle r="5" fill="#0b1b26"/>
+      <path d="M-2 2l4-4"/>
+    </g>
+  </defs>
+  <g stroke="none">
+    <rect width="600" height="360" fill="#0b1b26"/>
+    <rect width="600" height="360" fill="url(#bg)"/>
+  </g>
+  <path d="M25 180h550M300 16v328" stroke-dasharray="8 8" opacity=".42"/>
+  <path d="M85 92h16m-8-8v16m410 154h16m-8-8v16M90 270h16m-8-8v16M490 90h16m-8-8v16" opacity=".55"/>
+  <g fill="#0b1b26">
+    <defs>
+      <g id="servo">
+        <rect x="-32" y="-25" width="61" height="57" rx="7" fill="url(#m)"/>
+        <path d="M-32-18h-9v10h9m61-10h9v10h-9"/>
+        <circle r="25"/>
+        <circle r="21" fill="url(#m)"/>
+        <circle r="12" stroke="#b4f5ff"/>
+        <circle r="7" fill="url(#s)"/>
+        <use xlink:href="#screw" x="-25" y="24"/>
+        <use xlink:href="#screw" x="22" y="24"/>
+      </g>
+      <g id="bracket">
+        <rect x="-15" y="-27" width="185" height="52" rx="10"/>
+        <rect x="-15" y="-27" width="185" height="52" rx="10" fill="url(#m)"/>
+        <path d="M20-19H126L118-10H40ZM20 18H125L115 8H41ZM68-4H115V4H68Z"/>
+        <path d="M31-1H57" stroke="#b4f5ff" stroke-width="3"/>
+      </g>
+    </defs>
+    <g fill="none" opacity=".7">
+      <ellipse cx="267" cy="286" rx="165" ry="39" stroke-dasharray="6 6"/>
+      <path d="M92 290V59H469V271M194 42v235m170-238v181M105 255A154 154 0 0 1 342 92" stroke-dasharray="4 6"/>
+      <path d="M83 65l9-9 9 9m-18 215 9 9 9-9M431 59h40"/>
+    </g>
+    <g transform="translate(259 278)">
+      <path d="M-114-1V9c0 40 228 40 228 0V-1Z" fill="url(#s)"/>
+      <ellipse rx="114" ry="28"/>
+      <path d="M-75-39V-6c0 26 150 26 150 0v-33" fill="url(#s)"/>
+      <ellipse cy="-39" rx="75" ry="18"/>
+      <path d="M-60-37v-8h120v9c0 27-120 27-120 0" fill="url(#m)"/>
+      <ellipse cy="-45" rx="60" ry="15"/>
+      <path d="M-48-49L-29-97H27L48-49Z" fill="url(#m)"/>
+      <use xlink:href="#screw" x="-96"/>
+      <use xlink:href="#screw" x="96"/>
+      <use xlink:href="#screw" y="20"/>
+    </g>
+    <g stroke-width="2">
+      <path d="M270 206C164 233 107 124 185 92Q301 11 360 100L440 164M242 193C168 236 128 98 182 90Q274 30 361 94" fill="none"/>
+      <g transform="translate(277 190) rotate(-124) scale(.8 .85)">
+        <use xlink:href="#bracket"/>
+      </g>
+      <g transform="translate(245 207) rotate(-122) scale(.88 .82)">
+        <use xlink:href="#bracket"/>
+      </g>
+      <g transform="translate(250 204) rotate(-17)">
+        <use xlink:href="#servo"/>
+      </g>
+      <path d="M175 73L355 55 372 85 350 106 190 127Z"/>
+      <g transform="translate(188 96) rotate(-6) scale(1.07 .86)">
+        <use xlink:href="#bracket"/>
+      </g>
+      <g transform="translate(181 95) rotate(16)">
+        <use xlink:href="#servo"/>
+      </g>
+      <g transform="translate(348 78) rotate(46) scale(.66 .71)">
+        <use xlink:href="#bracket"/>
+      </g>
+      <g transform="translate(349 78) rotate(-6) scale(.87)">
+        <use xlink:href="#servo"/>
+      </g>
+      <g transform="translate(418 156) rotate(38) scale(.66)">
+        <use xlink:href="#servo"/>
+      </g>
+      <g transform="translate(427 173) rotate(25)">
+        <path d="M-24 0H24V50H-24Z" fill="url(#s)"/>
+        <path d="M-30 8H30V20H-30ZM-28 33H28V43H-28Z" fill="url(#m)"/>
+        <path d="M-9 43L-35 64V100L-25 108V73L0 56 25 73V108L35 100V64L9 43" fill="url(#m)"/>
+        <path d="M-22 81V106M22 81V106" stroke="#b4f5ff" stroke-width="4"/>
+        <use xlink:href="#screw" x="-16" y="56"/>
+        <use xlink:href="#screw" x="16" y="56"/>
+      </g>
+    </g>
+    <path d="M132 133A62 62 0 0 1 202 37l-12 4M384 44a53 53 0 0 1 11 58l-3-12" stroke="#b4f5ff" fill="none"/>
+  </g>
+</svg>

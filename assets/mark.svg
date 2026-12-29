@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 38" fill="none">
   <style>
-    svg{color:#50ebd6}
-    @media(prefers-color-scheme:light){svg{color:#006960}}
+    svg{color:#52e5ff}
+    @media(prefers-color-scheme:light){svg{color:#075368}}
   </style>
   <g stroke="currentColor" stroke-width="4.6" stroke-linecap="round">
     <path d="M23 8C18 2 5 3 5 11C5 21 24 15 24 26C24 35 9 36 4 29"/>

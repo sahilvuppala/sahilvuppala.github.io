@@ -4,6 +4,13 @@
 
 ## Changelog
 
+### V2
+
+- Adopted the dark research lab design with cyan accents, illustrated project cards and a responsive Engineering Journey. The original wiring diagram and software screenshots are accessible in Build notes.
+- Added a projected 3D view and an XY schematic for the same two-link model. The panel shows L1 = 250 mm and L2 = 260 mm. Both views share the shoulder and elbow controls, endpoint coordinates and reset.
+- Kept the five projects in portfolio order and the milestones in development order. The last V1.2 checkpoint is `ffe9e8b`.
+- V2.1 is planned for stabilization and optimization. MathWorks credentials are deferred to V2.2 pending verification. Expanded engineering documentation is reserved for V3.
+
 ### V1.2
 
 - Replaced the header mark and favicon with an SVG monogram. The V uses two links and a pivot. The 1200 × 630 social preview pairs the same mark with the portfolio arm.

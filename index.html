@@ -5,167 +5,191 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Sahil Vuppala | Robotics &amp; AI Portfolio</title>
   <meta name="description" content="Robotics and AI student at Manipal University Jaipur. Explore Sahil Vuppala’s work in robot manipulation, computer vision, feedback control and simulation.">
-  <meta name="theme-color" content="#090e14">
+  <meta name="theme-color" content="#071119">
   <link rel="canonical" href="https://sahilvuppala.github.io/">
-  <link rel="icon" href="assets/mark.svg?v=1.2" type="image/svg+xml">
+  <link rel="icon" href="assets/mark.svg?v=2.0" type="image/svg+xml">
   <meta property="og:title" content="Sahil Vuppala | Robotics &amp; AI">
   <meta property="og:description" content="Explore my robotics projects and try a two-joint arm simulation.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sahilvuppala.github.io/">
-  <meta property="og:image" content="https://sahilvuppala.github.io/assets/social.png?v=1.2">
+  <meta property="og:image" content="https://sahilvuppala.github.io/assets/social.png?v=2.0">
   <meta property="og:image:alt" content="Sahil Vuppala, Robotics and AI, beside a two-link robot arm schematic">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=1.2">
-  <script src="site.js?v=1.2" defer></script>
+  <link rel="stylesheet" href="style.css?v=2.0">
+  <script src="site.js?v=2.0" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#home" aria-label="Sahil Vuppala home"><img src="assets/mark.svg?v=1.2" width="49" height="32" alt=""></a>
+      <a class="brand" href="#home" aria-label="Sahil Vuppala home">
+        <img src="assets/mark.svg?v=2.0" width="46" height="29" alt=""><span>Sahil Vuppala</span>
+      </a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/sahil-vuppala-06b82632b/">LinkedIn <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+        <a class="btn primary" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+        <a class="mobile-email" href="mailto:sahil8790999936@gmail.com">Email <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+        <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav" hidden>Menu <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></button>
+      </div>
       <nav aria-label="Main" id="nav">
-        <a href="#home">Home</a>
         <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="social">
-        <a href="https://github.com/sahilvuppala" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg></a>
-        <a href="https://www.linkedin.com/in/sahil-vuppala-06b82632b/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg></a>
-        <button id="menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="nav" hidden><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg></button>
-      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero" id="home" aria-labelledby="name">
       <div class="wrap hero-inner">
         <div class="intro">
-          <div class="kicker">Engineering portfolio</div>
-          <h1 id="name">Sahil Vuppala<span>.</span></h1>
-          <p class="degree">B.Tech Robotics &amp; Artificial Intelligence</p>
-          <p class="school">Manipal University Jaipur</p>
+          <div class="kicker">Robotics &nbsp;/&nbsp; Artificial Intelligence</div>
+          <h1 id="name">Sahil <span>Vuppala</span></h1>
           <p class="description">I build robots and simulations to learn how machines see, move, and respond to the world around them.</p>
+          <p class="school">Manipal University Jaipur &nbsp;·&nbsp; B.Tech</p>
           <div class="actions">
-            <a class="btn primary" href="#projects">Explore Projects <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
-            <a class="btn" href="#contact"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg> Contact Me</a>
+            <a class="btn primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
+            <a href="https://github.com/sahilvuppala">GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
           </div>
         </div>
-        <figure class="sim" aria-label="Interactive demonstration of a planar two-link arm">
-          <svg id="arm" viewBox="0 0 620 388" role="img" aria-labelledby="arm-title arm-desc">
-            <title id="arm-title">Two-joint robot arm schematic</title>
-            <desc id="arm-desc">A planar forward kinematics simulation. The 250 mm first link rotates from the positive X axis. The 260 mm second link rotates relative to the first. Y points up.</desc>
-            <defs>
-              <linearGradient id="steel" x2="0" y2="1">
-                <stop stop-color="#7891a1"/><stop offset=".12" stop-color="#354856"/><stop offset=".48" stop-color="#172633"/><stop offset=".87" stop-color="#101d28"/><stop offset="1" stop-color="#425764"/>
-              </linearGradient>
-              <linearGradient id="edge" x2="0" y2="1">
-                <stop stop-color="#bcd3dd"/><stop offset=".35" stop-color="#6e8290"/><stop offset=".75" stop-color="#314552"/><stop offset="1" stop-color="#101b25"/>
-              </linearGradient>
-              <linearGradient id="stand">
-                <stop stop-color="#0c151e"/><stop offset=".24" stop-color="#405561"/><stop offset=".32" stop-color="#2d424e"/><stop offset=".77" stop-color="#0f1b24"/><stop offset="1" stop-color="#263b48"/>
-              </linearGradient>
-              <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v7" stroke="#9bafbd" stroke-width="1.5"/></pattern>
-              <radialGradient id="light"><stop stop-color="#5dffed" stop-opacity=".72"/><stop offset="1" stop-color="#00ebda" stop-opacity="0"/></radialGradient>
-              <filter id="halo" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
-              <g id="bolt" fill="#0b131d" stroke="#9cb6c6" stroke-width=".85"><circle r="3.2"/><path d="M-1.4 1.4 1.4-1.4"/></g>
-              <g id="hub">
-                <circle r="41" fill="#101a23" stroke="#c2d3de" stroke-width="1.5"/>
-                <circle r="37" fill="url(#steel)" stroke="#8799aa"/>
-                <circle r="32" fill="#0a151f" stroke="#596f7c"/>
-                <circle r="28.5" stroke="#46ffee" stroke-width="6" filter="url(#halo)" opacity=".6"/>
-                <circle r="28.5" stroke="#57fff1" stroke-width="2.6"/>
-                <circle r="24" fill="url(#stand)" stroke="#8bafbf"/>
-                <circle r="19" fill="#132330" stroke="#698592" stroke-dasharray="2 3"/>
-                <circle r="13.5" fill="url(#steel)" stroke="#acd5de"/>
-                <circle r="8.5" fill="#0b1c25" stroke="#627d8e"/>
-                <circle r="4" fill="#6fffee" stroke="none"/>
-                <use href="#bolt" transform="rotate(22.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(67.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(112.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(157.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(202.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(247.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(292.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(337.5) translate(36 0) scale(.74)"/>
-              </g>
-              <g id="jaw" fill="url(#steel)" stroke="#bdd3dd" stroke-width="1.4">
-                <path d="M186-8l23-24h23l16 14-5 6-16-9h-12L197-2Z"/>
-                <path d="M200-17l12-11h18l10 9" stroke="#64818f" fill="none"/>
-                <path d="m235-16 8 4 5-6" stroke="#5ef4de" stroke-width="2"/>
-                <use href="#bolt" x="214" y="-26"/>
-              </g>
-            </defs>
-            <g fill="none" stroke-width="1" transform="translate(124 297)">
-              <g stroke="#678492" opacity=".56">
-                <path d="M-91 0H455M0 42V-265" stroke-dasharray="6 6"/>
-                <path d="M-72 0V-5M-48 0V-5M-24 0V-5 M0-240h-5M0-216h-5M0-192h-5M0-168h-5M0-144h-5M0-120h-5M0-96h-5M0-72h-5 M0-250A250 250 0 0 1 250 0M-68-240A250 250 0 0 1 0-250" stroke-dasharray="3 5"/>
-                <path d="M0-232A232 232 0 0 1 232 0" stroke-dasharray="1 6" stroke-width="5"/>
-                <path d="M-5-258 0-267 5-258M446-5l9 5-9 5" stroke="#b8d3de"/>
-                <path d="M-65-204h10m-5-5v10M276-240h10m-5-5v10M416-174h10m-5-5v10M300 57h10m-5-5v10"/>
-              </g>
-              <g class="axis"><text x="-5" y="-277">Y</text><text x="466" y="5">X</text></g>
-              <path id="projection" d="M0-106.62H360.64V0" stroke="#51e3d1" opacity=".56" stroke-dasharray="5 6"/>
-              <g id="angles" stroke="#51e3d1" stroke-width="1.35">
-                <path id="arc1" d="M85 0A85 85 0 0 0 42.5-73.612" />
-                <path id="ref2" d="M125-216.5l45-78" stroke-dasharray="5 5" opacity=".7"/>
-                <path id="arc2" d="M165.5-286.65A81 81 0 0 1 198.41-182.27"/>
-                <g class="theta"><text id="theta1" x="89" y="-47">θ₁</text><text id="theta2" x="221" y="-242">θ₂</text></g>
-              </g>
-              <g stroke="#acbfca" stroke-width="1.35">
-                <path d="M-69 68H69V57L58 51H-58L-69 57Z" fill="url(#stand)"/>
-                <path d="M-56 51l5-12H51l5 12zM-47 39v-7h94v7Z" fill="url(#steel)"/>
-                <path d="M-50 43H50M-68 59H68" stroke="#738d9c"/>
-                <path d="M-48 33H48" stroke="#51e3d1" stroke-width="3"/>
-                <path d="M-48 30v-35a48 48 0 0 1 96 0v35z" fill="url(#stand)"/>
-                <use href="#bolt" x="-57" y="62"/><use href="#bolt" x="57" y="62"/>
-                <path d="M-89 69H89v9H-89Z" fill="url(#hatch)" stroke="none"/>
-                <path d="M-95 69H95"/>
-              </g>
-              <g id="link1" transform="rotate(-60)" stroke="#bed1dc" stroke-width="1.5">
-                <path d="M6-36C40-80 179-31 235-41M6-30C60-67 181-27 231-35" stroke="#7896a4" stroke-width="2.5"/>
-                <path d="M-5-37H50L70-31H184L210-37H245V37H206L184 32H65L46 37H-5Z" fill="url(#steel)"/>
-                <path d="M34-29L76-23H178L212-30 228-14V14L209 30 180 23H70L37 29Z" stroke="#6d899a" fill="#172634"/>
-                <path d="M61-12 75-17H176L191-11V11L176 17H75L61 12Z" stroke="#93abb9" fill="#09141e"/>
-                <path d="M70-7H180M70 7H180" stroke="#4c6a7a" stroke-width="2"/>
-                <path d="M80 0H168" stroke="#45ebd6" stroke-width="3"/>
-                <path d="M46-27V27M53-26V26M197-25V25M204-26V26" stroke="#8ca4b0"/>
-                <use href="#bolt" x="63" y="-20"/><use href="#bolt" x="63" y="20"/><use href="#bolt" x="187" y="-20"/><use href="#bolt" x="187" y="20"/>
-              </g>
-              <g id="elbow" transform="translate(125 -216.506)">
-                <g id="link2" transform="rotate(25)" stroke="#c1d6de" stroke-width="1.45">
-                  <path d="M4-38C54-65 88-20 149-28" stroke="#8ba2af" stroke-width="2.6"/>
-                  <path d="M0-33H45L60-27 142-23 156-17V17L143 23 60 27 45 33H0Z" fill="url(#steel)"/>
-                  <path d="M42-24L65-18 136-16V16L65 18 42 24Z" fill="#192936" stroke="#7994a4"/>
-                  <path d="M53-10H130V10H53Z" fill="#0b1822" stroke="#698490"/>
-                  <path d="M60 0H106" stroke="#4ef5df" stroke-width="3"/>
-                  <path d="M111 6l4-12m2 12 4-12m2 12 4-12" stroke="#97b6c4"/>
-                  <use href="#bolt" x="48" y="-16"/><use href="#bolt" x="48" y="16"/>
-                  <path d="M138-22h9v44h-9zm17 4h14v36h-14z" fill="url(#edge)"/>
-                  <path d="M151-20V20" stroke="#55f9e3" stroke-width="3"/>
-                  <use href="#jaw"/><use href="#jaw" transform="scale(1 -1)"/>
-                  <path d="M168-21H188L201-11V11L188 21H168Z" fill="url(#steel)"/>
-                  <path d="M176-19V19" stroke="#688295"/>
-                  <use href="#bolt" x="188" y="-10"/><use href="#bolt" x="188" y="10"/>
+        <figure class="sim" aria-label="Interactive two-link arm simulation">
+          <div class="sim-head">
+            <span>Fig. 01 &nbsp;/&nbsp; Two-link arm</span>
+            <span class="lengths"><span>L1 = 250 mm</span><span>L2 = 260 mm</span></span>
+            <div class="view" role="group" aria-label="Camera view" hidden>
+              <button type="button" id="orbit" aria-pressed="true" aria-label="3D view">3D</button>
+              <button type="button" id="front" aria-pressed="false" aria-label="Front view, XY plane">XY</button>
+            </div>
+          </div>
+          <div class="scene">
+            <svg id="arm" viewBox="0 0 620 388" role="img" aria-labelledby="arm-title arm-desc">
+              <title id="arm-title">Two-joint robot arm schematic</title>
+              <desc id="arm-desc">A planar forward kinematics simulation. The 250 mm first link rotates from the positive X axis. The 260 mm second link rotates relative to the first. Y points up.</desc>
+              <defs>
+                <linearGradient id="steel" x2="0" y2="1">
+                  <stop stop-color="#7891a1"/><stop offset=".12" stop-color="#354856"/><stop offset=".48" stop-color="#172633"/><stop offset=".87" stop-color="#101d28"/><stop offset="1" stop-color="#425764"/>
+                </linearGradient>
+                <linearGradient id="edge" x2="0" y2="1">
+                  <stop stop-color="#bcd3dd"/><stop offset=".35" stop-color="#6e8290"/><stop offset=".75" stop-color="#314552"/><stop offset="1" stop-color="#101b25"/>
+                </linearGradient>
+                <linearGradient id="stand">
+                  <stop stop-color="#0c151e"/><stop offset=".24" stop-color="#405561"/><stop offset=".32" stop-color="#2d424e"/><stop offset=".77" stop-color="#0f1b24"/><stop offset="1" stop-color="#263b48"/>
+                </linearGradient>
+                <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v7" stroke="#9bafbd" stroke-width="1.5"/></pattern>
+                <radialGradient id="light"><stop stop-color="#52e5ff" stop-opacity=".72"/><stop offset="1" stop-color="#52e5ff" stop-opacity="0"/></radialGradient>
+                <filter id="halo" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+                <g id="bolt" fill="#0b131d" stroke="#9cb6c6" stroke-width=".85"><circle r="3.2"/><path d="M-1.4 1.4 1.4-1.4"/></g>
+                <g id="hub">
+                  <circle r="41" fill="#101a23" stroke="#c2d3de" stroke-width="1.5"/>
+                  <circle r="37" fill="url(#steel)" stroke="#8799aa"/>
+                  <circle r="32" fill="#0a151f" stroke="#596f7c"/>
+                  <circle r="28.5" stroke="#52e5ff" stroke-width="6" filter="url(#halo)" opacity=".6"/>
+                  <circle r="28.5" stroke="#52e5ff" stroke-width="2.6"/>
+                  <circle r="24" fill="url(#stand)" stroke="#8bafbf"/>
+                  <circle r="19" fill="#132330" stroke="#698592" stroke-dasharray="2 3"/>
+                  <circle r="13.5" fill="url(#steel)" stroke="#acd5de"/>
+                  <circle r="8.5" fill="#0b1c25" stroke="#627d8e"/>
+                  <circle r="4" fill="#52e5ff" stroke="none"/>
+                  <use href="#bolt" transform="rotate(22.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(67.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(112.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(157.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(202.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(247.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(292.5) translate(36 0) scale(.74)"/><use href="#bolt" transform="rotate(337.5) translate(36 0) scale(.74)"/>
                 </g>
-                <use href="#hub"/>
+                <g id="jaw" fill="url(#steel)" stroke="#bdd3dd" stroke-width="1.4">
+                  <path d="M186-8l23-24h23l16 14-5 6-16-9h-12L197-2Z"/>
+                  <path d="M200-17l12-11h18l10 9" stroke="#64818f" fill="none"/>
+                  <path d="m235-16 8 4 5-6" stroke="#52e5ff" stroke-width="2"/>
+                  <use href="#bolt" x="214" y="-26"/>
+                </g>
+              </defs>
+              <g id="ground" fill="none" stroke="#285064" stroke-width=".85"></g>
+              <g id="model" fill="none" stroke-width="1" transform="translate(124 297)">
+                <g id="construction">
+                  <g stroke="#678492" opacity=".56">
+                    <path d="M-91 0H455M0 42V-265" stroke-dasharray="6 6"/>
+                    <path d="M-72 0V-5M-48 0V-5M-24 0V-5 M0-240h-5M0-216h-5M0-192h-5M0-168h-5M0-144h-5M0-120h-5M0-96h-5M0-72h-5 M0-250A250 250 0 0 1 250 0M-68-240A250 250 0 0 1 0-250" stroke-dasharray="3 5"/>
+                    <path d="M0-232A232 232 0 0 1 232 0" stroke-dasharray="1 6" stroke-width="5"/>
+                    <path d="M-5-258 0-267 5-258M446-5l9 5-9 5" stroke="#b8d3de"/>
+                    <path d="M-65-204h10m-5-5v10M276-240h10m-5-5v10M416-174h10m-5-5v10M300 57h10m-5-5v10"/>
+                  </g>
+                  <g class="axis"><text x="-5" y="-277">Y</text><text x="466" y="5">X</text></g>
+                  <path id="projection" d="M0-106.62H360.64V0" stroke="#52e5ff" opacity=".56" stroke-dasharray="5 6"/>
+                  <g id="angles" stroke="#52e5ff" stroke-width="1.35">
+                    <path id="arc1" d="M85 0A85 85 0 0 0 42.5-73.612" />
+                    <path id="ref2" d="M125-216.5l45-78" stroke-dasharray="5 5" opacity=".7"/>
+                    <path id="arc2" d="M165.5-286.65A81 81 0 0 1 198.41-182.27"/>
+                    <g class="theta"><text id="theta1" x="89" y="-47">θ₁</text><text id="theta2" x="221" y="-242">θ₂</text></g>
+                  </g>
+                </g>
+                <g id="base-depth"></g>
+                <g stroke="#acbfca" stroke-width="1.35">
+                  <path d="M-69 68H69V57L58 51H-58L-69 57Z" fill="url(#stand)"/>
+                  <path d="M-56 51l5-12H51l5 12zM-47 39v-7h94v7Z" fill="url(#steel)"/>
+                  <path d="M-50 43H50M-68 59H68" stroke="#738d9c"/>
+                  <path d="M-48 33H48" stroke="#52e5ff" stroke-width="3"/>
+                  <path d="M-48 30v-35a48 48 0 0 1 96 0v35z" fill="url(#stand)"/>
+                  <use href="#bolt" x="-57" y="62"/><use href="#bolt" x="57" y="62"/>
+                  <path d="M-89 69H89v9H-89Z" fill="url(#hatch)" stroke="none"/>
+                  <path d="M-95 69H95"/>
+                </g>
+                <g id="upper-depth"></g>
+                <g id="link1" transform="rotate(-60)" stroke="#bed1dc" stroke-width="1.5">
+                  <path d="M6-36C40-80 179-31 235-41M6-30C60-67 181-27 231-35" stroke="#7896a4" stroke-width="2.5"/>
+                  <path d="M-5-37H50L70-31H184L210-37H245V37H206L184 32H65L46 37H-5Z" fill="url(#steel)"/>
+                  <path d="M34-29L76-23H178L212-30 228-14V14L209 30 180 23H70L37 29Z" stroke="#6d899a" fill="#172634"/>
+                  <path d="M61-12 75-17H176L191-11V11L176 17H75L61 12Z" stroke="#93abb9" fill="#09141e"/>
+                  <path d="M70-7H180M70 7H180" stroke="#4c6a7a" stroke-width="2"/>
+                  <path d="M80 0H168" stroke="#52e5ff" stroke-width="3"/>
+                  <path d="M46-27V27M53-26V26M197-25V25M204-26V26" stroke="#8ca4b0"/>
+                  <use href="#bolt" x="63" y="-20"/><use href="#bolt" x="63" y="20"/><use href="#bolt" x="187" y="-20"/><use href="#bolt" x="187" y="20"/>
+                </g>
+                <g id="lower-depth"></g>
+                <g id="elbow" transform="translate(125 -216.506)">
+                  <g id="link2" transform="rotate(25)" stroke="#c1d6de" stroke-width="1.45">
+                    <path d="M4-38C54-65 88-20 149-28" stroke="#8ba2af" stroke-width="2.6"/>
+                    <path d="M0-33H45L60-27 142-23 156-17V17L143 23 60 27 45 33H0Z" fill="url(#steel)"/>
+                    <path d="M42-24L65-18 136-16V16L65 18 42 24Z" fill="#192936" stroke="#7994a4"/>
+                    <path d="M53-10H130V10H53Z" fill="#0b1822" stroke="#698490"/>
+                    <path d="M60 0H106" stroke="#52e5ff" stroke-width="3"/>
+                    <path d="M111 6l4-12m2 12 4-12m2 12 4-12" stroke="#97b6c4"/>
+                    <use href="#bolt" x="48" y="-16"/><use href="#bolt" x="48" y="16"/>
+                    <path d="M138-22h9v44h-9zm17 4h14v36h-14z" fill="url(#edge)"/>
+                    <path d="M151-20V20" stroke="#52e5ff" stroke-width="3"/>
+                    <use href="#jaw"/><use href="#jaw" transform="scale(1 -1)"/>
+                    <path d="M168-21H188L201-11V11L188 21H168Z" fill="url(#steel)"/>
+                    <path d="M176-19V19" stroke="#688295"/>
+                    <use href="#bolt" x="188" y="-10"/><use href="#bolt" x="188" y="10"/>
+                  </g>
+                  <use href="#hub"/>
+                </g>
+                <use href="#hub" transform="scale(1.09)"/>
+                <g id="tip" transform="translate(360.64 -106.62)" stroke="#52e5ff">
+                  <circle r="27" fill="url(#light)" stroke="none"/>
+                  <circle r="12"/><circle r="4" fill="#52e5ff"/>
+                  <path d="M-19 0h10M0-19v10M0 9v10M9 0h10"/>
+                </g>
+                <g id="callout" transform="translate(360.64 -106.62)">
+                  <path d="M10-10l27-34h74" stroke="#52e5ff"/>
+                  <text class="tool-label" x="37" y="-53">TOOL TIP</text>
+                </g>
               </g>
-              <use href="#hub" transform="scale(1.09)"/>
-              <g id="tip" transform="translate(360.64 -106.62)" stroke="#5effe9">
-                <circle r="27" fill="url(#light)" stroke="none"/>
-                <circle r="12"/><circle r="4" fill="#81fff2"/>
-                <path d="M-19 0h10M0-19v10M0 9v10M9 0h10"/>
-              </g>
-              <g id="callout" transform="translate(360.64 -106.62)">
-                <path d="M10-10l27-34h74" stroke="#65eede"/>
-                <text class="tool-label" x="37" y="-53">TOOL TIP</text>
-              </g>
-            </g>
-          </svg>
+            </svg>
+            <svg class="triad" viewBox="0 0 90 84" aria-hidden="true" hidden>
+              <path d="M32 52l39 4" stroke="#52e5ff"/><text x="75" y="61">X</text>
+              <path d="M32 52V14" stroke="#f0f8ff"/><text x="28" y="11">Y</text>
+              <path d="M32 52L8 68" stroke="#aac1d0"/><text x="1" y="81">Z</text>
+              <circle cx="32" cy="52" r="2.5" fill="#f0f8ff"/>
+            </svg>
+          </div>
           <figcaption>
-            <div class="readout"><span class="demo-name"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#wave"/></svg> <span id="demo-mode">Static demo</span></span>
+            <div class="readout">
               <output id="xy" for="q1 q2" aria-live="polite" aria-atomic="true"><span>X <b id="x">360.6</b></span> <span>Y <b id="y">106.6</b></span> mm</output>
+              <button type="reset" form="controls" aria-label="Reset joint angles" hidden>Reset <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#reset"/></svg></button>
             </div>
             <form id="controls" hidden>
-              <label for="q1"><span><em>θ₁</em> Shoulder <b id="a1">60°</b></span><input id="q1" type="range" min="15" max="115" value="60"></label>
-              <label for="q2"><span><em>θ₂</em> Elbow <b id="a2">−85°</b></span><input id="q2" type="range" min="-135" max="0" value="-85"></label>
-              <button type="reset" title="Reset joint angles" aria-label="Reset joint angles"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#reset"/></svg></button>
+              <label for="q1"><span>Shoulder <b id="a1">60°</b></span><input id="q1" type="range" min="15" max="115" value="60"></label>
+              <label for="q2"><span>Elbow <b id="a2">−85°</b></span><input id="q2" type="range" min="-135" max="0" value="-85"></label>
             </form>
           </figcaption>
         </figure>
@@ -173,7 +197,7 @@
     </section>
     <section class="wrap block" id="projects" aria-labelledby="work-title">
       <div class="section-head">
-        <h2 id="work-title">Selected Projects<span class="count">05</span></h2>
+        <h2 id="work-title">Selected projects<span class="count">05</span></h2>
         <div class="switch" role="group" aria-label="Project layout" hidden>
           <button aria-label="Grid view" title="Grid view" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"/></svg></button>
           <button aria-label="List view" title="List view" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#list"/></svg></button>
@@ -182,11 +206,11 @@
       <div id="cards">
         <article class="tracker">
           <div class="art">
-            <img src="assets/tracker.svg" alt="" loading="lazy">
-            <span class="num">01</span><span class="caption">Concept illustration</span>
+            <img src="assets/tracker.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
           </div>
           <div class="info">
-            <div class="category">Computer vision</div>
+            <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2026">2026</time></div>
+            <div class="category">01 &nbsp;/&nbsp; Computer vision</div>
             <h3>OpenCV Pan-Tilt Face Tracker</h3>
             <p>This educational adaptation of Owen O’Brien’s tracker demonstrated horizontal tracking at the expo. Print tolerances restricted tilt.</p>
             <ul class="tags"><li>OpenCV</li><li>Python</li><li>Arduino</li></ul>
@@ -200,43 +224,44 @@
                 <p>The Arduino sketch assumes a 1920 × 1080 image, so changing the webcam resolution can change the range of motion. The tracker sends coordinates for every detected face.</p>
               </details>
               <div class="links">
-                <a href="https://github.com/sahilvuppala/opencv-pan-tilt-face-tracker" aria-label="OpenCV Pan-Tilt Face Tracker on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a href="https://github.com/sahilvuppala/opencv-pan-tilt-face-tracker" aria-label="OpenCV Pan-Tilt Face Tracker on GitHub">GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
               </div>
             </div>
           </div>
         </article>
         <article class="servo">
           <div class="art">
-            <img src="assets/wiring.svg" alt="Six potentiometers connected to an Arduino Nano and a PCA9685 servo driver" loading="lazy">
-            <span class="num">02</span><span class="caption">Wiring diagram</span>
+            <img src="assets/servo.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
           </div>
           <div class="info">
-            <div class="category">Manipulation</div>
-            <h3>6-DOF Robotic Arm</h3>
+            <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2025">2025</time></div>
+            <div class="category">02 &nbsp;/&nbsp; Manipulation</div>
+            <h3>6-DOF Potentiometer-Controlled Robotic Arm</h3>
             <p>I wired six potentiometers to an Arduino Nano so each knob controls one servo on a frame designed by OmArTronics.</p>
             <ul class="tags"><li>Arduino Nano</li><li>PCA9685</li><li>C++</li></ul>
             <div class="notes">
               <details>
                 <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-                <p><a href="https://omartronics.com/product/6-dof-robotic-arm-diy-guide/">OmArTronics</a> designed the 3D-printed frame. My repository documents the electronics, wiring and control firmware. <a href="assets/wiring.svg">View wiring diagram <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
+                <p><a href="https://omartronics.com/product/6-dof-robotic-arm-diy-guide/">OmArTronics</a> designed the 3D-printed frame. My repository documents the electronics, wiring and control firmware.</p>
+                <a class="preview" href="assets/wiring.svg"><img src="assets/wiring.svg" loading="lazy" alt="Six potentiometers connected to an Arduino Nano and a PCA9685 servo driver">View wiring diagram <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
                 <h4>What I learned</h4>
                 <p>I learned to map analog readings to servo pulse widths and separate the servo power supply from the logic supply.</p>
                 <h4>Results &amp; limitations</h4>
                 <p>The firmware updates all six channels every 20 ms. The operator sets each joint position manually.</p>
               </details>
               <div class="links">
-                <a href="https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm" aria-label="6-DOF Robotic Arm on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a href="https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm" aria-label="6-DOF Potentiometer-Controlled Robotic Arm on GitHub">GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
               </div>
             </div>
           </div>
         </article>
         <article class="line">
           <div class="art">
-            <img src="assets/line.svg" alt="" loading="lazy">
-            <span class="num">03</span><span class="caption">Concept illustration</span>
+            <img src="assets/line.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
           </div>
           <div class="info">
-            <div class="category">Feedback control</div>
+            <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2024">2024</time></div>
+            <div class="category">03 &nbsp;/&nbsp; Feedback control</div>
             <h3>PD Line-Following Robot</h3>
             <p>Five infrared sensors read the track. A proportional–derivative controller adjusts the left and right wheel speeds to steer.</p>
             <ul class="tags"><li>Arduino Nano</li><li>QTRSensors</li><li>L298N</li></ul>
@@ -250,24 +275,25 @@
                 <p>The robot calibrates on startup. Near either edge of the sensor array, a fixed pivot takes over from the PD loop for sharp turns.</p>
               </details>
               <div class="links">
-                <a href="https://github.com/sahilvuppala/pd-line-following-robot" aria-label="PD Line-Following Robot on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a href="https://github.com/sahilvuppala/pd-line-following-robot" aria-label="PD Line-Following Robot on GitHub">GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
               </div>
             </div>
           </div>
         </article>
         <article class="arena">
           <div class="art">
-            <img src="assets/breachline.webp" alt="Breachline lobby with bot difficulty and arena selection" loading="lazy">
-            <span class="num">04</span><span class="caption">Screenshot</span>
+            <img src="assets/arena.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
           </div>
           <div class="info">
-            <div class="category">Game development · AI-assisted</div>
+            <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2026">2026</time></div>
+            <div class="category">04 &nbsp;/&nbsp; Game development · AI-assisted</div>
             <h3>Breachline</h3>
             <p>A browser-based arena game with solo bot practice and online matches. Players can switch maps, adjust controls and customise the HUD.</p>
             <ul class="tags"><li>JavaScript</li><li>Three.js</li><li>PeerJS</li><li>WebRTC</li></ul>
             <div class="notes">
               <details>
                 <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <a class="preview" href="assets/breachline.webp"><img src="assets/breachline.webp" loading="lazy" alt="Breachline lobby with bot difficulty and arena selection">Screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
 
                 <h4>What I learned</h4>
                 <p>I explored how to keep movement responsive by predicting it locally, then correcting it against updates from the host.</p>
@@ -275,7 +301,7 @@
                 <p>The host validates shots and updates the match. Online play depends on each player’s connection to the host. The browser game needs internet access to load its libraries.</p>
               </details>
               <div class="links">
-                <a href="https://github.com/sahilvuppala/breachline" aria-label="Breachline on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a href="https://github.com/sahilvuppala/breachline" aria-label="Breachline on GitHub">GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
                 <a href="https://sahilvuppala.github.io/breachline/" aria-label="Breachline live demo">Live demo <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
               </div>
             </div>
@@ -283,26 +309,26 @@
         </article>
         <article class="lab">
           <div class="art">
-            <img src="assets/lab.webp" alt="Manipulator Lab showing joint controls and a 3D model in the forward kinematics view" loading="lazy">
-            <span class="num">05</span><span class="caption">Screenshot</span>
+            <img src="assets/arm.svg?v=2.0" alt="" loading="lazy" width="620" height="388">
           </div>
           <div class="info">
-            <div class="category">Simulation · AI-assisted</div>
+            <div class="caption">Schematic &nbsp;/&nbsp; <time datetime="2026">2026</time></div>
+            <div class="category">05 &nbsp;/&nbsp; Simulation · AI-assisted</div>
             <h3>Manipulator Lab</h3>
             <p>An interactive robotics textbook with a 3D, two-degree-of-freedom arm simulator. Move a joint and compare the pose with the equations.</p>
             <ul class="tags"><li>Rust</li><li>WebAssembly</li><li>Kinematics</li></ul>
             <div class="notes">
               <details>
                 <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <a class="preview" href="assets/lab.webp"><img src="assets/lab.webp" loading="lazy" alt="Manipulator Lab joint controls and 3D arm in the forward kinematics view">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
                 <p><a href="assets/plots.webp">View motion plots and torque breakdown <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
-                <p><a href="assets/lab.webp">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
                 <h4>What I learned</h4>
                 <p>I explored how two elbow configurations can reach the same point and why the Jacobian loses rank when the links line up.</p>
                 <h4>Results &amp; limitations</h4>
                 <p>The lab runs in the browser and includes 32 lessons. The arm is rendered in 3D, but both links move in one vertical plane.</p>
               </details>
               <div class="links">
-                <a href="https://github.com/sahilvuppala/manipulator-lab" aria-label="Manipulator Lab on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a href="https://github.com/sahilvuppala/manipulator-lab" aria-label="Manipulator Lab on GitHub">GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
                 <a href="https://sahilvuppala.github.io/manipulator-lab/" aria-label="Manipulator Lab live demo">Live demo <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
               </div>
             </div>
@@ -310,25 +336,27 @@
         </article>
       </div>
     </section>
-    <section class="wrap block journey" id="journey" aria-labelledby="journey-title">
-      <h2 id="journey-title">Engineering Journey</h2>
-      <ol>
-        <li><a href="https://github.com/sahilvuppala/pd-line-following-robot"><time datetime="2024">2024</time>Line-Following Robots</a>Started with a basic two-IR-sensor line follower, then progressed to an IR sensor array and PD feedback control.</li>
-        <li><a href="https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm"><time datetime="2025">2025</time>6-DOF Potentiometer-Controlled Robotic Arm</a>Built a manually controlled robotic arm using potentiometers, Arduino and servo motors.</li>
-        <li><a href="https://github.com/sahilvuppala/opencv-pan-tilt-face-tracker"><time datetime="2026">2026</time>OpenCV Pan-Tilt Face Tracker</a>Explored computer vision and Arduino integration through an educational adaptation of an existing face-tracking mechanism.</li>
-        <li><a href="https://github.com/sahilvuppala/breachline"><time datetime="2026">2026</time>Breachline</a>Developed an AI-assisted browser multiplayer arena game.</li>
-        <li><a href="https://github.com/sahilvuppala/manipulator-lab"><time datetime="2026">2026</time>Manipulator Lab</a>Created an AI-assisted interactive robotics textbook and 3D manipulator simulator using Rust and WebAssembly.</li>
-      </ol>
+    <section class="block journey" id="journey" aria-labelledby="journey-title">
+      <div class="wrap">
+        <h2 id="journey-title">Engineering Journey</h2>
+        <ol>
+          <li><a href="https://github.com/sahilvuppala/pd-line-following-robot"><time datetime="2024">2024</time>Line-Following Robots</a>Started with a basic two-IR-sensor line follower, then progressed to an IR sensor array and PD feedback control.</li>
+          <li><a href="https://github.com/sahilvuppala/6dof-potentiometer-robotic-arm"><time datetime="2025">2025</time>6-DOF Potentiometer-Controlled Robotic Arm</a>Built a manually controlled robotic arm using potentiometers, Arduino and servo motors.</li>
+          <li><a href="https://github.com/sahilvuppala/opencv-pan-tilt-face-tracker"><time datetime="2026">2026</time>OpenCV Pan-Tilt Face Tracker</a>Explored computer vision and Arduino integration through an educational adaptation of an existing face-tracking mechanism.</li>
+          <li><a href="https://github.com/sahilvuppala/breachline"><time datetime="2026">2026</time>Breachline</a>Developed an AI-assisted browser multiplayer arena game.</li>
+          <li><a href="https://github.com/sahilvuppala/manipulator-lab"><time datetime="2026">2026</time>Manipulator Lab</a>Created an AI-assisted interactive robotics textbook and 3D manipulator simulator using Rust and WebAssembly.</li>
+        </ol>
+      </div>
     </section>
     <div class="wrap profile block">
       <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About Me</h2>
+        <h2 id="about-title">About me</h2>
         <p>I’m Sahil, a Robotics &amp; AI student at Manipal University Jaipur. I’m interested in autonomous systems, robot manipulation, control systems and computer vision.</p>
         <p>I like comparing what a model predicts with what actually happens on the bench. Sometimes the difference comes down to something as small as the fit of a printed part.</p>
         <div class="education"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#study"/></svg> <div>B.Tech Robotics &amp; Artificial Intelligence<small>Manipal University Jaipur</small></div></div>
       </section>
       <section id="skills" aria-labelledby="skills-title">
-        <h2 id="skills-title">Technical Skills</h2>
+        <h2 id="skills-title">Technical skills</h2>
         <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chip"/></svg> Hands-on tools</h3>
         <ul class="tags"><li>Python</li><li>Arduino</li><li>Git</li><li>GitHub</li><li>OpenCV</li></ul>
         <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book"/></svg> Currently learning</h3>
@@ -339,17 +367,17 @@
     </div>
     <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <div class="kicker">Contact</div>
-        <h2 id="contact-title">Get in touch<span>.</span></h2>
+        <h2 id="contact-title">Get in touch</h2>
         <p>Have a question about a build or an idea for a robotics project?</p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:sahil8790999936@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg> Email Me</a>
-          <a class="btn" href="https://github.com/sahilvuppala"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
-          <a class="btn" href="https://www.linkedin.com/in/sahil-vuppala-06b82632b/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg> LinkedIn <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
-        </div>
-        <div class="email">
-          <a class="address" href="mailto:sahil8790999936@gmail.com">sahil8790999936@gmail.com</a>
-          <button id="copy-email" type="button" hidden aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button>
+        <div class="contacts">
+          <div class="email">
+            <a class="address" href="mailto:sahil8790999936@gmail.com">sahil8790999936@gmail.com</a>
+            <button id="copy-email" type="button" hidden aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button>
+          </div>
+          <div class="actions">
+            <a href="https://github.com/sahilvuppala"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+            <a href="https://www.linkedin.com/in/sahil-vuppala-06b82632b/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg> LinkedIn <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+          </div>
         </div>
         <div id="copy-status" role="status"></div>
       </div>
