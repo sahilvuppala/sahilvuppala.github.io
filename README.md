@@ -4,12 +4,37 @@
 
 ## Changelog
 
+### V2.1
+
+- Preserves the single-page V2 lab, monogram, copy, project order and destinations. V2 is available at `0f8a7c5` (local branch `checkpoint-v2`). MathWorks credentials remain deferred to V2.2. Separate pages and case studies remain deferred to V3.
+- Reuses the shaded elbow rim, skips unchanged upper-arm geometry and batches section tracking once per animation frame. Project images decode asynchronously.
+- Uses the available CSS width. Below 660 px the hero and projects stack. From 660 px the introduction and arm share a row. The arm panel uses its own width to wrap labels and stack the narrowest controls. No resize handler reinitializes the simulation.
+- Adds named build-note disclosures, focusable section destinations, stronger slider contrast, 44 px slider and view controls, forced-color styles and responsive menu focus handling.
+- FontTools reduced the local WOFF2 pair from 74,008 to 41,392 bytes. Inter covers weights 400–700 and Space Grotesk 500–700. The subsets retain basic Latin, Latin-1 and selected punctuation and symbols. For broader language support, start with the original files in the V2 commit and update both the font URLs and heading preload together.
+
+#### Local validation
+
+Median of seven fresh Chrome 159 contexts per version and size, alternating order, with the V2 commit and V2.1 served from memory over loopback. No network or CPU throttling. Sizes are rounded decoded resource bodies including the document, sampled 850 ms after font readiness. The elbow test times 408 synchronous 3D slider updates after 80 warmups. It measures script and DOM work, excluding frame painting.
+
+| Viewport | Version | Load event | First contentful paint | Resources | Layout shift | Elbow test |
+|---|---|---:|---:|---:|---:|---:|
+| 1440 × 900 | V2 | 84 ms | 88 ms | 158 KiB | 0.0001 | 20.6 ms |
+| 1440 × 900 | V2.1 | 70 ms | 84 ms | 128 KiB | 0.0001 | 8.8 ms |
+| 390 × 844 | V2 | 81 ms | 84 ms | 146 KiB | 0 | 20.1 ms |
+| 390 × 844 | V2.1 | 70 ms | 80 ms | 116 KiB | 0 | 8.9 ms |
+
+These timings describe local testing only. Small paint differences can vary between runs. A trial preloading both fonts increased median first paint by 8 ms on both sizes, so only Space Grotesk is preloaded.
+
+- Checked grid and list with notes open at 30 widths from 280 to 1920 px. Tested a continuous resize sequence including 320 × 830, 768 × 884, 884 × 768 and 853 × 344 with XY selected and the elbow focused. Angles, endpoint and keyboard control persisted.
+- Checked 64 poses per view against forward kinematics and SVG bounds. Tested reset, intro interruption, reduced motion, keyboard navigation, touch emulation, short landscape menus, disabled JavaScript and mocked clipboard success and denial.
+- axe-core reported no violations in the tested WCAG A/AA rules at 1440 and 390 px. This is a limited automated check. Physical phones, hinge occlusion, hardware folding, assistive technologies and other browser engines remain untested.
+- All local asset links, repositories, demos and credit pages responded successfully. LinkedIn returned HTTP 999 to automated requests. Its URL and the mail links match V2. No email was sent.
+
 ### V2
 
 - Adopted the dark research lab design with cyan accents, illustrated project cards and a responsive Engineering Journey. The original wiring diagram and software screenshots are accessible in Build notes.
 - Added a projected 3D view and an XY schematic for the same two-link model. The panel shows L1 = 250 mm and L2 = 260 mm. Both views share the shoulder and elbow controls, endpoint coordinates and reset.
 - Kept the five projects in portfolio order and the milestones in development order. The last V1.2 checkpoint is `ffe9e8b`.
-- V2.1 is planned for stabilization and optimization. MathWorks credentials are deferred to V2.2 pending verification. Expanded engineering documentation is reserved for V3.
 
 ### V1.2
 

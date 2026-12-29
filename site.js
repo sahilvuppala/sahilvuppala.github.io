@@ -76,7 +76,10 @@ const mount = extrusion(byId('base-depth'), [[-48,-6],[48,-6],[48,32],[56,51],[-
 const upper = extrusion(byId('upper-depth'), [[0,-37],[50,-37],[70,-31],[184,-31],[210,-37],[245,-37],[245,37],[206,37],[184,32],[65,32],[46,37],[0,37]], 49);
 const shoulder = extrusion(byId('upper-depth'), disk(45), 58);
 const lower = extrusion(byId('lower-depth'), [[0,-33],[45,-33],[60,-27],[142,-23],[156,-17],[188,-17],[201,-11],[201,11],[188,17],[156,17],[143,23],[60,27],[45,33],[0,33]], 39);
-const elbow = extrusion(byId('lower-depth'), disk(41), 50);
+// The round elbow translates without rotating. Shade its rim once.
+const rim = document.createElementNS(model.namespaceURI, 'g');
+byId('lower-depth').append(rim);
+extrusion(rim, disk(41), 50)(0,0,0);
 stand(0,0,0);
 mount(0,0,0);
 shoulder(0,0,0);
@@ -88,11 +91,12 @@ for (let x=-160; x<=480; x+=40) grid += `M${floorPoint(x,-240)}L${floorPoint(x,1
 for (let z=-240; z<=120; z+=40) grid += `M${floorPoint(-160,z)}L${floorPoint(480,z)}`;
 svgPath(ground,'none','#264959',.75).setAttribute('d',grid);
 
+let lastShoulder;
 function renderSpatial(a,b,ex,ey,x,y) {
-  upper(0,0,-a);
+  if (a !== lastShoulder) upper(0,0,-a);
+  lastShoulder = a;
   lower(ex,-ey,-a-b);
-  elbow(ex,-ey,0);
-  set('model','transform',`matrix(${cx} ${sy*sx} 0 ${cy} 0 0)`);
+  rim.setAttribute('transform', `translate(${ex} ${-ey})`);
   const px = cx*x, py = sy*sx*x - cy*y;
   const qx = cx*ex, qy = sy*sx*ex - cy*ey;
   const left = Math.min(-106,qx-72,px-56);
@@ -108,7 +112,7 @@ function renderArm() {
   const [dx, dy] = polar(260, a + b);
   const x = ex + dx;
   const y = ey + dy;
-  const [rx, ry] = polar(103, a);
+
 
   set('link1', 'transform', `rotate(${-a})`);
   move('elbow', ex, ey);
@@ -117,13 +121,13 @@ function renderArm() {
   if (spatial) {
     renderSpatial(a,b,ex,ey,x,y);
   } else {
+    const [rx, ry] = polar(103, a);
     move('callout', x, y);
     set('callout', 'opacity', (a + b > 10 || x < 130) ? 0 : 1);
     set('projection', 'd', `M0 ${-y}H${x}V0`);
     set('ref2', 'd', `M${ex} ${-ey}l${rx} ${-ry}`);
     angleMark(1, 0, 0, 85, 0, a);
     angleMark(2, ex, ey, 81, a, b);
-    set('model','transform','translate(124 297)');
     // Expand the camera only as needed so the elbow, tool and base stay in-frame.
     const left = Math.min(0, 124 + ex - 115, 124 + x - 55);
     const top = Math.min(0, 297 - ey - 114, 297 - y - 83);
@@ -171,6 +175,7 @@ function settle(start) {
 
 function selectView(use3D) {
   spatial = use3D;
+  set('model', 'transform', spatial ? `matrix(${cx} ${sy*sx} 0 ${cy} 0 0)` : 'translate(124 297)');
   set('orbit', 'aria-pressed', spatial);
   set('front', 'aria-pressed', !spatial);
   for (const el of [ground, triad, ...model.querySelectorAll('[id$="-depth"]')]) {
@@ -214,6 +219,7 @@ const menu = byId('menu');
 const nav = byId('nav');
 menu.hidden = false;
 function showMenu(open) {
+  if (open === nav.classList.contains('open')) return;
   menu.setAttribute('aria-expanded', String(open));
   nav.classList.toggle('open', open);
 }
@@ -232,25 +238,41 @@ document.addEventListener('keydown', event => {
   }
 });
 document.querySelector('header').addEventListener('focusout', e => {
-  if (!e.currentTarget.contains(e.relatedTarget)) showMenu(false);
+  if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) showMenu(false);
 });
 
 const links = [...nav.querySelectorAll('a')];
+const sections = links.map(link => byId(link.hash.slice(1)));
+let currentLink;
+let pending = false;
+function scheduleSection() {
+  if (pending) return;
+  pending = true;
+  requestAnimationFrame(currentSection);
+}
 function currentSection() {
+  pending = false;
   const end = scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
-  const active = links.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= Math.max(105, innerHeight * .32));
+  const active = links.filter((link, i) => sections[i].getBoundingClientRect().top <= Math.max(105, innerHeight * .32));
   const sharedRow = byId('skills').offsetTop === byId('about').offsetTop;
   let current = active.at(-1)?.hash;
   if (sharedRow && current === '#skills' && location.hash !== '#skills') current = '#about';
   if (end) current = ['#about','#skills'].includes(location.hash) ? location.hash : '#contact';
-  for (const link of links) {
-    if (link.hash !== current) link.removeAttribute('aria-current');
-    else if (!link.hasAttribute('aria-current')) link.setAttribute('aria-current','location');
-  }
+  const next = links.find(link => link.hash === current);
+  if (currentLink === next) return;
+  currentLink?.removeAttribute('aria-current');
+  next?.setAttribute('aria-current', 'location');
+  currentLink = next;
 }
-matchMedia('(max-width:840px)').addEventListener('change', () => showMenu(false));
+matchMedia('(max-width:840px)').addEventListener('change', e => {
+  const focused = document.activeElement;
+  showMenu(false);
+  if (e.matches && nav.contains(focused)) menu.focus({preventScroll:true});
+  if (!e.matches && (focused === menu || focused === links.at(-1))) links[0].focus({preventScroll:true});
+});
+if ('ResizeObserver' in window) new ResizeObserver(scheduleSection).observe(document.body);
 for (const event of ['scroll','resize','hashchange','load']) {
-  window.addEventListener(event, currentSection, {passive:true});
+  window.addEventListener(event, scheduleSection, {passive:true});
 }
 currentSection();
 

@@ -17,9 +17,9 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2.0">
-  <script src="site.js?v=2.0" defer></script>
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2?v=2.1" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2.1">
+  <script src="site.js?v=2.1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -43,8 +43,8 @@
       </nav>
     </div>
   </header>
-  <main id="main">
-    <section class="hero" id="home" aria-labelledby="name">
+  <main id="main" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="name" tabindex="-1">
       <div class="wrap hero-inner">
         <div class="intro">
           <div class="kicker">Robotics &nbsp;/&nbsp; Artificial Intelligence</div>
@@ -187,15 +187,15 @@
               <output id="xy" for="q1 q2" aria-live="polite" aria-atomic="true"><span>X <b id="x">360.6</b></span> <span>Y <b id="y">106.6</b></span> mm</output>
               <button type="reset" form="controls" aria-label="Reset joint angles" hidden>Reset <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#reset"/></svg></button>
             </div>
-            <form id="controls" hidden>
-              <label for="q1"><span>Shoulder <b id="a1">60°</b></span><input id="q1" type="range" min="15" max="115" value="60"></label>
-              <label for="q2"><span>Elbow <b id="a2">−85°</b></span><input id="q2" type="range" min="-135" max="0" value="-85"></label>
+            <form aria-label="Joint angles" id="controls" hidden>
+              <label for="q1"><span>Shoulder <b aria-hidden="true" id="a1">60°</b></span><input id="q1" type="range" min="15" max="115" value="60"></label>
+              <label for="q2"><span>Elbow <b aria-hidden="true" id="a2">−85°</b></span><input id="q2" type="range" min="-135" max="0" value="-85"></label>
             </form>
           </figcaption>
         </figure>
       </div>
     </section>
-    <section class="wrap block" id="projects" aria-labelledby="work-title">
+    <section class="wrap block" id="projects" aria-labelledby="work-title" tabindex="-1">
       <div class="section-head">
         <h2 id="work-title">Selected projects<span class="count">05</span></h2>
         <div class="switch" role="group" aria-label="Project layout" hidden>
@@ -206,7 +206,7 @@
       <div id="cards">
         <article class="tracker">
           <div class="art">
-            <img src="assets/tracker.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
+            <img src="assets/tracker.svg?v=2.0" alt="" loading="lazy" decoding="async" width="600" height="360">
           </div>
           <div class="info">
             <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2026">2026</time></div>
@@ -216,7 +216,7 @@
             <ul class="tags"><li>OpenCV</li><li>Python</li><li>Arduino</li></ul>
             <div class="notes">
               <details>
-                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <summary aria-label="Build notes for OpenCV Pan-Tilt Face Tracker">Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
                 <p><a href="https://github.com/OwenTheGreenBean/Face-Tracking-Turret">Owen O’Brien (OwenTheGreenBean)</a> designed the mechanism and wrote the original tracker. I kept his Arduino sketch unchanged, set the Python serial port to COM5 and added a two-second startup delay. The repository also includes standalone camera and detection checks.</p>
                 <h4>What I learned</h4>
                 <p>I learned to test the camera, face detection and serial connection separately before connecting the servos.</p>
@@ -231,7 +231,7 @@
         </article>
         <article class="servo">
           <div class="art">
-            <img src="assets/servo.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
+            <img src="assets/servo.svg?v=2.0" alt="" loading="lazy" decoding="async" width="600" height="360">
           </div>
           <div class="info">
             <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2025">2025</time></div>
@@ -241,9 +241,9 @@
             <ul class="tags"><li>Arduino Nano</li><li>PCA9685</li><li>C++</li></ul>
             <div class="notes">
               <details>
-                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <summary aria-label="Build notes for 6-DOF Potentiometer-Controlled Robotic Arm">Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
                 <p><a href="https://omartronics.com/product/6-dof-robotic-arm-diy-guide/">OmArTronics</a> designed the 3D-printed frame. My repository documents the electronics, wiring and control firmware.</p>
-                <a class="preview" href="assets/wiring.svg"><img src="assets/wiring.svg" loading="lazy" alt="Six potentiometers connected to an Arduino Nano and a PCA9685 servo driver">View wiring diagram <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <a class="preview" href="assets/wiring.svg"><img src="assets/wiring.svg" loading="lazy" decoding="async" alt="Six potentiometers connected to an Arduino Nano and a PCA9685 servo driver">View wiring diagram <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
                 <h4>What I learned</h4>
                 <p>I learned to map analog readings to servo pulse widths and separate the servo power supply from the logic supply.</p>
                 <h4>Results &amp; limitations</h4>
@@ -257,7 +257,7 @@
         </article>
         <article class="line">
           <div class="art">
-            <img src="assets/line.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
+            <img src="assets/line.svg?v=2.0" alt="" loading="lazy" decoding="async" width="600" height="360">
           </div>
           <div class="info">
             <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2024">2024</time></div>
@@ -267,7 +267,7 @@
             <ul class="tags"><li>Arduino Nano</li><li>QTRSensors</li><li>L298N</li></ul>
             <div class="notes">
               <details>
-                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <summary aria-label="Build notes for PD Line-Following Robot">Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
 
                 <h4>What I learned</h4>
                 <p>I learned how sensor calibration changes the steering error and how the derivative term responds to a sudden change in that error.</p>
@@ -282,7 +282,7 @@
         </article>
         <article class="arena">
           <div class="art">
-            <img src="assets/arena.svg?v=2.0" alt="" loading="lazy" width="600" height="360">
+            <img src="assets/arena.svg?v=2.0" alt="" loading="lazy" decoding="async" width="600" height="360">
           </div>
           <div class="info">
             <div class="caption">Concept illustration &nbsp;/&nbsp; <time datetime="2026">2026</time></div>
@@ -292,8 +292,8 @@
             <ul class="tags"><li>JavaScript</li><li>Three.js</li><li>PeerJS</li><li>WebRTC</li></ul>
             <div class="notes">
               <details>
-                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-                <a class="preview" href="assets/breachline.webp"><img src="assets/breachline.webp" loading="lazy" alt="Breachline lobby with bot difficulty and arena selection">Screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <summary aria-label="Build notes for Breachline">Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <a class="preview" href="assets/breachline.webp"><img src="assets/breachline.webp" loading="lazy" decoding="async" alt="Breachline lobby with bot difficulty and arena selection">Screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
 
                 <h4>What I learned</h4>
                 <p>I explored how to keep movement responsive by predicting it locally, then correcting it against updates from the host.</p>
@@ -309,7 +309,7 @@
         </article>
         <article class="lab">
           <div class="art">
-            <img src="assets/arm.svg?v=2.0" alt="" loading="lazy" width="620" height="388">
+            <img src="assets/arm.svg?v=2.0" alt="" loading="lazy" decoding="async" width="620" height="388">
           </div>
           <div class="info">
             <div class="caption">Schematic &nbsp;/&nbsp; <time datetime="2026">2026</time></div>
@@ -319,8 +319,8 @@
             <ul class="tags"><li>Rust</li><li>WebAssembly</li><li>Kinematics</li></ul>
             <div class="notes">
               <details>
-                <summary>Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
-                <a class="preview" href="assets/lab.webp"><img src="assets/lab.webp" loading="lazy" alt="Manipulator Lab joint controls and 3D arm in the forward kinematics view">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
+                <summary aria-label="Build notes for Manipulator Lab">Build notes <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg></summary>
+                <a class="preview" href="assets/lab.webp"><img src="assets/lab.webp" loading="lazy" decoding="async" alt="Manipulator Lab joint controls and 3D arm in the forward kinematics view">Open full lab screenshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a>
                 <p><a href="assets/plots.webp">View motion plots and torque breakdown <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#out"/></svg></a></p>
                 <h4>What I learned</h4>
                 <p>I explored how two elbow configurations can reach the same point and why the Jacobian loses rank when the links line up.</p>
@@ -336,7 +336,7 @@
         </article>
       </div>
     </section>
-    <section class="block journey" id="journey" aria-labelledby="journey-title">
+    <section class="block journey" id="journey" aria-labelledby="journey-title" tabindex="-1">
       <div class="wrap">
         <h2 id="journey-title">Engineering Journey</h2>
         <ol>
@@ -349,13 +349,13 @@
       </div>
     </section>
     <div class="wrap profile block">
-      <section id="about" aria-labelledby="about-title">
+      <section id="about" aria-labelledby="about-title" tabindex="-1">
         <h2 id="about-title">About me</h2>
         <p>I’m Sahil, a Robotics &amp; AI student at Manipal University Jaipur. I’m interested in autonomous systems, robot manipulation, control systems and computer vision.</p>
         <p>I like comparing what a model predicts with what actually happens on the bench. Sometimes the difference comes down to something as small as the fit of a printed part.</p>
         <div class="education"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#study"/></svg> <div>B.Tech Robotics &amp; Artificial Intelligence<small>Manipal University Jaipur</small></div></div>
       </section>
-      <section id="skills" aria-labelledby="skills-title">
+      <section id="skills" aria-labelledby="skills-title" tabindex="-1">
         <h2 id="skills-title">Technical skills</h2>
         <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chip"/></svg> Hands-on tools</h3>
         <ul class="tags"><li>Python</li><li>Arduino</li><li>Git</li><li>GitHub</li><li>OpenCV</li></ul>
@@ -365,7 +365,7 @@
         <p class="stack">Breachline uses JavaScript and Three.js. Manipulator Lab runs Rust compiled to WebAssembly.</p>
       </section>
     </div>
-    <section id="contact" class="contact" aria-labelledby="contact-title">
+    <section id="contact" class="contact" aria-labelledby="contact-title" tabindex="-1">
       <div class="wrap">
         <h2 id="contact-title">Get in touch</h2>
         <p>Have a question about a build or an idea for a robotics project?</p>
