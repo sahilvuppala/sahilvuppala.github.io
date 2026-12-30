@@ -40,7 +40,8 @@ header {position:sticky;top:0;background:rgb(7 17 25 / .97);z-index:3;border-bot
 nav {position:absolute;left:48%;transform:translateX(-50%)}
 nav a {padding-block:12px;position:relative}
 nav [aria-current] {color:var(--accent)}
-nav [aria-current]::after {content:"";position:absolute;inset:auto 0 4px;height:2px;background:currentColor}
+nav a::after {content:"";position:absolute;inset:auto 0 4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left}
+nav [aria-current]::after,nav a:focus-visible::after {transform:scaleX(1)}
 #menu,nav a:last-child,.social .mobile-email {display:none}
 .hero {border-bottom:1px solid var(--line)}
 .hero-inner {display:grid;grid-template-columns:510fr 690fr;gap:clamp(32px,3.33vw,48px);align-items:center;padding:48px 0 56px}
@@ -103,7 +104,11 @@ h2 {font-size:clamp(34px,3.34vw,48px)}
 #cards {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:32px 24px;align-items:start}
 article {grid-column:span 2;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:12px}
 .arena,.lab {grid-column:span 3}
-article:focus-within,article:hover {border-color:#4c8094}
+article:focus-within {border-color:#4c8094}
+@media(hover:hover) and (pointer:fine) {
+  article:hover {border-color:#4c8094}
+  nav a:hover::after {transform:scaleX(1)}
+}
 .art {overflow:hidden;aspect-ratio:1.8;border-bottom:1px solid var(--line);background:#0b1b26}
 .art img {width:100%;height:100%;display:block;object-fit:cover}
 .arena .art,.lab .art {aspect-ratio:2.46}
@@ -269,13 +274,18 @@ footer {padding-block:18px;border-top:1px solid var(--line);font-size:14px;color
   .address {font-size:clamp(16px,5.1vw,19px)}
   .section-head h2 {font-size:24px}
 }
-@keyframes arrive {from {opacity:.78;transform:translateY(8px)}}
+@keyframes arrive {from {opacity:.82;transform:translateY(6px)}}
 @media(prefers-reduced-motion:no-preference) {
   html {scroll-behavior:smooth}
   a,button,summary,article {transition:color .18s,border-color .2s,background-color .18s}
-  article.entered,.journey li.entered,details[open] .preview {animation:arrive .36s ease-out}
-  .art img,summary svg,#menu svg {transition:transform .35s ease}
-  @media(hover:hover) {article:hover .art img {transform:scale(1.04)}}
+  .entered,details[open] .preview {animation:arrive .32s ease-out}
+  nav a::after {transition:transform .18s ease-out}
+  nav.open {animation:arrive .16s ease-out}
+  summary svg,#menu svg {transition:transform .35s ease}
+  @media(hover:hover) and (pointer:fine) {
+    .art img {transition:transform .32s cubic-bezier(.2,.65,.35,1)}
+    article:hover .art img {transform:scale(1.018)}
+  }
 }
 
 /* Keep keyboard focus visible within clipped panels and sticky navigation. */

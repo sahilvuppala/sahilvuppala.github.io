@@ -308,8 +308,11 @@ if (motion.matches && 'IntersectionObserver' in window) {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
       observer.unobserve(entry.target);
-      if (motion.matches) entry.target.classList.add('entered');
+      if (motion.matches && !entry.target.matches(':focus-within')) {
+        entry.target.classList.add('entered');
+        entry.target.addEventListener('animationend', () => entry.target.classList.remove('entered'), {once:true});
+      }
     }
   });
-  document.querySelectorAll('article, .journey li').forEach(el => observer.observe(el));
+  document.querySelectorAll('section h2, article, .journey li').forEach(el => observer.observe(el));
 }
